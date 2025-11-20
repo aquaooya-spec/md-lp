@@ -38,198 +38,114 @@
 
 <body class="bg-white text-gray-900">
 
-<!-- ========================================================= -->
-<!-- ① ヒーロー（ファーストビュー） -->
-<!-- ========================================================= -->
+<body class="bg-white text-gray-900">
 
-<section class="bg-blue-700 text-white py-24">
-  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+  <!-- ========================= -->
+  <!-- シンプルなヘッダー -->
+  <!-- ========================= -->
+  <header class="border-b border-gray-200 bg-white/80 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
 
-    <!-- テキスト -->
-    <div>
-      <h1 class="text-3xl md:text-5xl font-bold leading-relaxed mb-6">
-        金融機関が “貸し続けたい” と言う<br>決算書をつくる。
-      </h1>
+      <!-- ロゴ -->
+      <div class="text-sm md:text-base font-semibold tracking-wide">
+        MDサービス
+      </div>
 
-      <p class="text-blue-100 md:text-lg leading-relaxed mb-4">
-        継続融資 × 規模拡大に特化した正攻法<br>
-        「MDism不動産投資モデル」
-      </p>
-
-      <p class="text-blue-50 leading-relaxed mb-6">
-        融資環境が厳しくなった2020年以降に、<br>
-        <span class="font-semibold">18棟・家賃年収1.7億円</span>まで拡大。<br>
-        この成果を支えたのが、<strong>“決算書から逆算する”</strong> 不動産投資です。
-      </p>
-
-      <div class="mt-8 flex flex-col sm:flex-row gap-4">
+      <!-- ナビ（PC） -->
+      <nav class="hidden md:flex items-center gap-6 text-xs md:text-sm text-gray-700">
+        <a href="#concept" class="hover:text-gray-900">MDismとは</a>
+        <a href="#features" class="hover:text-gray-900">特徴</a>
+        <a href="/plans" class="hover:text-gray-900">プラン</a>
+        <a href="/profile" class="hover:text-gray-900">主催者</a>
+        <a href="/voices" class="hover:text-gray-900">参加者の声</a>
+        <a href="/contact" class="hover:text-gray-900">お問い合わせ</a>
         <a href="#cta"
-           class="bg-white text-blue-700 px-8 py-3 rounded-lg font-semibold shadow hover:bg-blue-50 transition">
-          無料オンライン説明会（60分）に予約する
+           class="ml-2 inline-flex items-center rounded-full px-4 py-2 text-xs font-semibold text-white shadow-sm"
+           style="background-color: var(--gold);">
+          無料説明会
         </a>
-        <a href="#plan"
-           class="border border-blue-100 text-blue-50 px-8 py-3 rounded-lg font-semibold hover:bg-blue-600 transition">
-          サービス内容を見る
-        </a>
-      </div>
-    </div>
-
-    <!-- 写真（仮） -->
-    <div class="flex justify-center md:justify-end">
-      <div class="w-full md:w-5/6 h-72 md:h-96 bg-blue-600/40 border border-blue-100/40 rounded-2xl flex items-center justify-center">
-        <p class="text-blue-100 text-sm text-center">
-          ここに<br>MD＋M先生の写真<br>（または信頼感のあるビジュアル）を配置
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- ========================================================= -->
-<!-- ② こんな悩み、ありませんか？ -->
-<!-- ========================================================= -->
-
-<section class="bg-gray-50 py-20">
-  <div class="max-w-4xl mx-auto px-6">
-
-    <h2 class="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-10">
-      こんな悩み、ありませんか？
-    </h2>
-
-    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-8 md:p-10">
-
-      <ul class="space-y-3 text-gray-800 text-base leading-relaxed mb-8">
-        <li>・1棟目は買えたけれど、2棟目の融資が止まっている</li>
-        <li>・法人化したものの、決算書の評価がなかなか上がらない</li>
-        <li>・銀行訪問のたびに、上手くいかない理由を説明できない</li>
-        <li>・村田会・クラブジャイアンに入っても、<br class="hidden md:block">
-             「結局なぜ買えるのか」が理解できていない</li>
-      </ul>
-
-      <p class="text-gray-700 leading-relaxed">
-        もし1つでも当てはまるなら、課題は「物件選び」ではなく、<br>
-        <span class="font-semibold text-blue-700">決算書の作り方と融資戦略</span>にある可能性があります。
-      </p>
-    </div>
-
-    <!-- ========================================================= -->
-<!-- ③ 解決策：MDism不動産投資モデルとは？ -->
-<!-- ========================================================= -->
-
-<section class="bg-white py-20" id="mdism">
-  <div class="max-w-5xl mx-auto px-6">
-
-    <h2 class="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-8">
-      解決策：MDism不動産投資モデルとは？
-    </h2>
-
-    <p class="text-center text-gray-700 text-base md:text-lg leading-relaxed mb-10">
-      <span class="font-semibold text-blue-700">
-        結論：“後先”から逆算することで、融資は継続できます。
-      </span>
-    </p>
-
-    <div class="grid md:grid-cols-2 gap-8">
-
-      <!-- 一般的な流れ -->
-      <div class="bg-gray-50 border border-gray-200 rounded-xl p-6">
-        <h3 class="font-semibold text-gray-800 mb-4 text-lg">一般的な不動産投資の流れ</h3>
-
-        <p class="text-gray-700 text-sm md:text-base leading-relaxed mb-4">
-          多くの投資家は次のような順番で動いています。
-        </p>
-
-        <ol class="list-decimal list-inside text-gray-700 text-sm md:text-base space-y-1">
-          <li>物件を探す</li>
-          <li>融資が付けば購入する</li>
-          <li>決算書が「結果として」できあがる</li>
-          <li>その決算書をもとに銀行が評価する</li>
-        </ol>
-      </div>
-
-      <!-- MDismの流れ -->
-      <div class="bg-blue-50 border border-blue-200 rounded-xl p-6">
-        <h3 class="font-semibold text-blue-700 mb-4 text-lg">MDism不動産投資モデルの流れ</h3>
-
-        <p class="text-gray-700 text-sm md:text-base leading-relaxed mb-4">
-          MDismでは、この流れを<strong>完全に逆転</strong>させます。
-        </p>
-
-        <ol class="list-decimal list-inside text-gray-700 text-sm md:text-base space-y-1">
-          <li>継続融資につながる「良い決算書」の形を決める</li>
-          <li>必要な数字（売上・利益・自己資本など）を逆算する</li>
-          <li>その条件を満たす物件だけを選んで購入する</li>
-          <li>結果として、金融機関が“貸し続けたくなる状態”が続く</li>
-        </ol>
-      </div>
-    </div>
-
-    <p class="text-center text-gray-700 text-sm md:text-base leading-relaxed mt-10">
-      この<strong class="text-blue-700">「決算書から逆算するモデル」</strong>こそ、<br>
-      他の不動産投資スクールには存在しない、MDサービス独自のアプローチです。
-    </p>
-
-  </div>
-</section>
-
-    <!-- ========================================================= -->
-<!-- ④ MDサービスの“3つの独自性” -->
-<!-- ========================================================= -->
-
-<section class="bg-gray-50 py-20" id="features">
-  <div class="max-w-6xl mx-auto px-6">
-
-    <h2 class="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-12">
-      MDサービスが選ばれる“3つの独自性”
-    </h2>
-
-    <div class="grid md:grid-cols-3 gap-10">
-
-      <!-- 独自性1 -->
-      <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-8">
-        <h3 class="text-lg font-semibold text-blue-700 mb-4">
-          ① 決算書デザイン（逆算戦略）
-        </h3>
-        <p class="text-gray-700 text-sm leading-relaxed">
-          「貸したくなる決算書」の形を先に決め、<br>
-          売上・経費・耐用年数・投資規模などを逆算。<br>
-          その条件を満たす物件のみを選ぶため、<br>
-          継続融資が通る“設計された投資”ができます。
-        </p>
-      </div>
-
-      <!-- 独自性2 -->
-      <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-8">
-        <h3 class="text-lg font-semibold text-blue-700 mb-4">
-          ② 貸す側 × 借りる側のW指導体制
-        </h3>
-        <p class="text-gray-700 text-sm leading-relaxed">
-          MD（実践者）：実際に18棟・家賃1.7億まで拡大してきた「借りる側」。<br><br>
-          M先生（元金融機関本部の融資責任者）：<br>
-          銀行内部の判断基準・係数・評価式まで理解する「貸す側」。<br><br>
-          不動産投資スクールでは極めて珍しい、両面からの指導が受けられます。
-        </p>
-      </div>
-
-      <!-- 独自性3 -->
-      <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-8">
-        <h3 class="text-lg font-semibold text-blue-700 mb-4">
-          ③ 厳格な融資環境でも通用した実績
-        </h3>
-        <p class="text-gray-700 text-sm leading-relaxed">
-          融資が厳格化した“冬の時代”（2020年以降）に、<br>
-          わずか数年で18棟・家賃年収1.7億円を達成。<br><br>
-          再現性のある「逆算モデル × 決算書デザイン × 銀行戦略」が<br>
-          実際に機能した結果です。
-        </p>
-      </div>
+      </nav>
 
     </div>
-  </div>
-</section>
+  </header>
 
+  <main>
 
+    <!-- ========================= -->
+    <!-- ① ファーストビュー（ゴールドグラデ＋ミニマル） -->
+    <!-- ========================= -->
+    <section class="hero-bg">
+      <div class="max-w-5xl mx-auto px-6 py-20 md:py-28">
+        
+        <!-- 小さなタグライン -->
+        <p class="text-xs md:text-sm text-gray-500 mb-4">
+          継続融資 × 規模拡大に特化した不動産投資メソッド
+        </p>
 
-  </div>
-</section>
+        <!-- メイン見出し -->
+        <h1 class="text-2xl md:text-4xl leading-relaxed md:leading-relaxed font-semibold mb-6">
+          金融機関が“貸し続けたい”と<br class="hidden md:block">
+          言う決算書をつくる。
+        </h1>
+
+        <!-- サブコピー -->
+        <p class="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
+          融資環境が厳しくなった2020年以降に、
+          <span class="font-semibold">18棟・家賃年収1.7億円</span>まで拡大。<br>
+          この成果を支えたのが、
+          <span class="font-semibold">“決算書から逆算する”不動産投資</span>です。
+        </p>
+
+        <p class="text-xs md:text-sm text-gray-600 leading-relaxed mb-10">
+          単に「利回りの良い物件を買う」のではなく、<br class="hidden md:block">
+          金融機関から見て「貸し続けたい」と思われる決算書を意図的にデザインする。<br>
+          それが<strong>MDism不動産投資モデル</strong>です。
+        </p>
+
+        <!-- CTAボタン群 -->
+        <div class="flex flex-col sm:flex-row gap-4 mb-12">
+          <a href="#cta"
+             class="inline-flex items-center justify-center rounded-full px-7 py-3 text-xs md:text-sm font-semibold text-white shadow-sm"
+             style="background-color: var(--gold);">
+            無料オンライン説明会（60分）に申し込む
+          </a>
+          <a href="/plans"
+             class="inline-flex items-center justify-center rounded-full px-7 py-3 text-xs md:text-sm font-semibold border border-gray-300 text-gray-800 bg-white hover:bg-gray-50 transition">
+            プランとサービス内容を見る
+          </a>
+        </div>
+
+        <!-- 右側に写真エリア（PC表示のみ） -->
+        <div class="mt-6 md:mt-10 grid md:grid-cols-2 gap-10 items-center">
+
+          <!-- 左：実績のミニカード -->
+          <div class="bg-white/70 border border-gray-200 rounded-xl p-6">
+            <p class="text-xs font-semibold text-gray-500 mb-3">MDの実践データ（抜粋）</p>
+            <ul class="text-xs md:text-sm text-gray-700 space-y-1 leading-relaxed">
+              <li>・18棟・282室／家賃年収<span class="font-semibold">1.7億円</span></li>
+              <li>・金融機関14行と取引／融資総額 <span class="font-semibold">15.0億円超</span></li>
+              <li>・購入18棟中13棟はオーバーローン</li>
+              <li>・2024年 延べ入居率 <span class="font-semibold">99.1％</span></li>
+            </ul>
+          </div>
+
+          <!-- 右：写真プレースホルダー -->
+          <div class="hidden md:flex items-center justify-center">
+            <div class="w-full h-48 bg-gray-100 border border-dashed border-gray-300 rounded-xl flex items-center justify-center">
+              <p class="text-xs text-gray-400 text-center px-4">
+                ここに<br>MD・M先生の写真や<br>イメージビジュアルを配置
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ここから下に ②悩み・③MDismとは… などを足していきます -->
+
+  </main>
+
+</body>
+</html>
