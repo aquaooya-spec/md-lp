@@ -63,49 +63,71 @@
 
 <body class="bg-white text-gray-900">
 
-  <!-- ====================== -->
-<!-- グローバルナビ（共通ヘッダー） -->
-<!-- ====================== -->
+<!-- ============================= -->
+<!--  固定ヘッダー（ゴールド基調） -->
+<!-- ============================= -->
 
-<header class="border-b border-gray-200 py-4 bg-white/90 backdrop-blur-sm sticky top-0 z-50">
-  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between">
+<header id="main-header"
+    class="fixed top-0 left-0 w-full z-50 transition-all duration-300"
+    style="background-color: var(--light-gold);">
 
-    <!-- 左：ロゴ（トップへ戻る） -->
-    <a href="/new-index.html" class="text-lg font-semibold text-gray-900 hover:opacity-80">
-      MDサービス
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <!-- ロゴ（画像差し替え可能） -->
+    <a href="new-index.html" class="flex items-center space-x-3">
+      <!-- 後で画像に差し替えられます -->
+      <img src="https://via.placeholder.com/140x40?text=MD+Logo"
+           alt="MDサービス"
+           id="header-logo"
+           class="h-10 md:h-12 object-contain transition-all duration-300">
     </a>
 
-    <!-- 右：メニュー -->
-    <nav class="space-x-6 text-sm">
-      <a href="/plan.html" class="text-gray-700 hover:text-gray-900">会員プラン</a>
-      <a href="/voice.html" class="text-gray-700 hover:text-gray-900">参加者の声</a>
-      <a href="/profile.html" class="text-gray-700 hover:text-gray-900">主催者プロフィール</a>
+    <!-- ナビゲーション -->
+    <nav class="hidden md:flex space-x-10 text-gray-800 font-medium">
+
+      <a href="#concept" class="hover:text-gray-900 transition">コンセプト</a>
+      <a href="#features" class="hover:text-gray-900 transition">特徴</a>
+      <a href="plan.html" class="hover:text-gray-900 transition">会員プラン</a>
+      <a href="#voices" class="hover:text-gray-900 transition">参加者の声</a>
+      <a href="#profile" class="hover:text-gray-900 transition">主催者プロフィール</a>
+      <a href="#faq" class="hover:text-gray-900 transition">FAQ</a>
+
     </nav>
+
+    <!-- CTAボタン -->
+    <a href="#cta"
+       class="hidden md:inline-block bg-yellow-600 text-white font-semibold px-6 py-3 rounded-full shadow-lg hover:bg-yellow-700 transition">
+       無料説明会
+    </a>
 
   </div>
 </header>
 
+<!-- ヘッダー分の余白 -->
+<div class="h-24 md:h-28"></div>
 
-<!-- ▼ ヘッダー用スクリプト（背景変更＋スマホメニュー） ▼ -->
+<!-- ============================= -->
+<!--   スクロール時の縮小アニメーション -->
+<!-- ============================= -->
 <script>
-  const header = document.getElementById("header");
-  const menuBtn = document.getElementById("menu-btn");
-  const mobileMenu = document.getElementById("mobile-menu");
+  const header = document.getElementById("main-header");
+  const logo = document.getElementById("header-logo");
 
-  // 1. スクロールで背景色変更
   window.addEventListener("scroll", () => {
     if (window.scrollY > 40) {
-      header.classList.add("bg-white", "shadow-md");
+      header.classList.add("py-2");
+      header.classList.remove("py-4");
+      logo.classList.add("h-8");
+      logo.classList.remove("h-10", "md:h-12");
     } else {
-      header.classList.remove("bg-white", "shadow-md");
+      header.classList.add("py-4");
+      header.classList.remove("py-2");
+      logo.classList.add("h-10", "md:h-12");
+      logo.classList.remove("h-8");
     }
   });
-
-  // 2. スマホメニュー開閉
-  menuBtn.addEventListener("click", () => {
-    mobileMenu.classList.toggle("hidden");
-  });
 </script>
+
 
 
   <main>
