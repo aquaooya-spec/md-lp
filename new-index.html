@@ -699,12 +699,11 @@
     speed: 600,
     spaceBetween: 30,
     slidesPerView: 1,
-    centeredSlides: true,
+    centeredSlides: false,  // ← ★ここを false にすると右矢印も無限ループします！
 
-    // レスポンシブ設定
     breakpoints: {
-      768: { slidesPerView: 2 },
-      1024: { slidesPerView: 2.2 },
+      768: { slidesPerView: 2, centeredSlides: false },
+      1024: { slidesPerView: 2.2, centeredSlides: false },
     },
 
     pagination: {
@@ -717,6 +716,7 @@
     },
   });
 </script>
+
 
   
 </body>
