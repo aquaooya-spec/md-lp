@@ -54,7 +54,7 @@
 <body class="bg-white text-gray-900">
 
 <!-- ============================= -->
-<!--  固定ヘッダー（ID追加済み） -->
+<!--  固定ヘッダー（スマホ最適化版） -->
 <!-- ============================= -->
 
 <header id="main-header"
@@ -63,6 +63,7 @@
 
   <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
+    <!-- ロゴ（画像差し替え可能） -->
     <a href="new-index.html" class="flex items-center space-x-3">
       <img src="https://via.placeholder.com/140x40?text=MD+Logo"
            alt="MDサービス"
@@ -70,6 +71,7 @@
            class="h-10 md:h-12 object-contain transition-all duration-300">
     </a>
 
+    <!-- PCナビ -->
     <nav class="hidden md:flex space-x-10 text-gray-800 font-medium">
       <a href="#concept" class="hover:text-gray-900 transition">コンセプト</a>
       <a href="#features" class="hover:text-gray-900 transition">特徴</a>
@@ -79,13 +81,46 @@
       <a href="#faq" class="hover:text-gray-900 transition">FAQ</a>
     </nav>
 
-    <a href="#cta"
-       class="hidden md:inline-block bg-yellow-600 text-white font-semibold px-6 py-3 rounded-full shadow-lg hover:bg-yellow-700 transition">
-       無料説明会
-    </a>
+    <!-- ▼ スマホ用ハンバーガーボタン -->
+    <button id="hamburgerBtn"
+            class="md:hidden flex flex-col space-y-1.5 focus:outline-none">
+      <span class="w-6 h-0.5 bg-gray-800"></span>
+      <span class="w-6 h-0.5 bg-gray-800"></span>
+      <span class="w-6 h-0.5 bg-gray-800"></span>
+    </button>
 
   </div>
+
+  <!-- ▼ スマホメニュー -->
+  <div id="mobileMenu"
+       class="md:hidden hidden flex-col bg-white border-t border-gray-200 px-6 py-4 space-y-4 text-gray-800 font-medium">
+
+    <a href="#concept" class="block">コンセプト</a>
+    <a href="#features" class="block">特徴</a>
+    <a href="plan.html" class="block">会員プラン</a>
+    <a href="#voices" class="block">参加者の声</a>
+    <a href="#profile" class="block">主催者プロフィール</a>
+    <a href="#faq" class="block">FAQ</a>
+
+    <a href="#cta"
+       class="block mt-2 text-center bg-yellow-600 text-white py-3 rounded-full">
+       無料説明会
+    </a>
+  </div>
 </header>
+
+<!-- ヘッダー余白 -->
+<div class="h-24 md:h-28"></div>
+
+  <script>
+  const btn = document.getElementById("hamburgerBtn");
+  const menu = document.getElementById("mobileMenu");
+
+  btn.addEventListener("click", () => {
+    menu.classList.toggle("hidden");
+  });
+</script>
+
 
 <div class="h-24 md:h-28"></div>
 
