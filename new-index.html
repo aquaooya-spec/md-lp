@@ -716,6 +716,143 @@
     </section>
 
     <!-- ============================== -->
+<!-- ◎ 主催者プロフィール（カルーセル） -->
+<!-- ============================== -->
+
+<section id="profile" class="py-28 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- 見出し -->
+    <div data-aos="fade-up" class="mb-16 text-center">
+      <div class="h-1.5 w-14 rounded-full mb-5 mx-auto"
+           style="background-color: var(--gold);"></div>
+      <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
+        主催者プロフィール
+      </h2>
+    </div>
+
+    <!-- カルーセル全体 -->
+    <div class="relative" data-aos="fade-up">
+
+      <!-- スライドエリア -->
+      <div id="profileCarousel"
+           class="flex transition-transform duration-500 ease-out">
+
+        <!-- --- MD --- -->
+        <div class="min-w-full px-4">
+          <div class="p-10 rounded-2xl shadow-lg border border-yellow-200 bg-[var(--light-gold)]">
+            
+            <h3 class="text-xl font-semibold text-gray-900 mb-4">MD（Toshiaki Watanabe）</h3>
+
+            <p class="text-gray-700 leading-relaxed mb-4">
+              現役で規模拡大を続ける不動産投資家。  
+              2020年に再開後、約4年で<strong>18棟・家賃年収1.67億円</strong>を達成。  
+              金融機関を味方に付ける「MDism不動産投資モデル」を体系化。
+            </p>
+
+            <ul class="text-gray-700 space-y-2 text-sm">
+              <li>・元外資系企業 マーケティング部長／事業部長</li>
+              <li>・金融機関14行以上と取引実績</li>
+              <li>・家賃年収1.7億円（2025年時点）</li>
+              <li>・宅建業・建設業の代表者</li>
+            </ul>
+
+          </div>
+        </div>
+
+        <!-- --- M先生 --- -->
+        <div class="min-w-full px-4">
+          <div class="p-10 rounded-2xl shadow-lg border border-yellow-200 bg-[var(--light-gold)]">
+
+            <h3 class="text-xl font-semibold text-gray-900 mb-4">M先生（財務・融資コンサルタント）</h3>
+
+            <p class="text-gray-700 leading-relaxed mb-4">
+              大手金融機関本部で融資責任者を務め、  
+              承認した不動産融資は<strong>累計1,000億円超</strong>。  
+              財務・税務・管理会計にも精通し、  
+              MDが財務を学んだ“師匠”として共同主催。
+            </p>
+
+            <ul class="text-gray-700 space-y-2 text-sm">
+              <li>・銀行の融資審査を知り尽くしたプロ</li>
+              <li>・企業会計／財務の最高レベルの専門家</li>
+              <li>・多数の富裕層クライアントを支援</li>
+            </ul>
+
+          </div>
+        </div>
+
+        <!-- --- Yさん（司法書士/MDプロパティ） --- -->
+        <div class="min-w-full px-4">
+          <div class="p-10 rounded-2xl shadow-lg border border-yellow-200 bg-[var(--light-gold)]">
+
+            <h3 class="text-xl font-semibold text-gray-900 mb-4">Yさん（司法書士・MDプロパティ）</h3>
+
+            <p class="text-gray-700 leading-relaxed mb-4">
+              司法書士・行政書士・宅建士の資格を持ち、  
+              MDプロパティの運営を担当。  
+              REINS物件の法務・権利関係の観点から  
+              投資家を強力にサポート。
+            </p>
+
+            <ul class="text-gray-700 space-y-2 text-sm">
+              <li>・司法書士試験を一発合格</li>
+              <li>・行政書士事務所／司法書士事務所を経営</li>
+              <li>・相続／家族信託／権利関係に精通</li>
+            </ul>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 左矢印 -->
+      <button id="profilePrev"
+              class="absolute top-1/2 -left-3 md:-left-6 transform -translate-y-1/2
+                     bg-white/90 border border-yellow-300 hover:bg-white
+                     rounded-full w-10 h-10 shadow flex items-center justify-center">
+        <span class="text-gold text-2xl font-bold">‹</span>
+      </button>
+
+      <!-- 右矢印 -->
+      <button id="profileNext"
+              class="absolute top-1/2 -right-3 md:-right-6 transform -translate-y-1/2
+                     bg-white/90 border border-yellow-300 hover:bg-white
+                     rounded-full w-10 h-10 shadow flex items-center justify-center">
+        <span class="text-gold text-2xl font-bold">›</span>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<script>
+  // ======== 主催者プロフィール カルーセル（ループあり） ========
+  const profileCarousel = document.getElementById("profileCarousel");
+  const profileNext = document.getElementById("profileNext");
+  const profilePrev = document.getElementById("profilePrev");
+
+  let profileIndex = 0;
+  const profileSlides = profileCarousel.children;
+  const profileTotal = profileSlides.length;
+
+  function updateProfileCarousel() {
+    profileCarousel.style.transform = `translateX(-${profileIndex * 100}%)`;
+  }
+
+  profileNext.addEventListener("click", () => {
+    profileIndex = (profileIndex + 1) % profileTotal;
+    updateProfileCarousel();
+  });
+
+  profilePrev.addEventListener("click", () => {
+    profileIndex = (profileIndex - 1 + profileTotal) % profileTotal;
+    updateProfileCarousel();
+  });
+</script>
+
+
+    <!-- ============================== -->
     <!-- セクション10：料金プラン -->
     <!-- ============================== -->
 
