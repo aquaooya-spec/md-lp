@@ -561,76 +561,113 @@
 </section>
 
 
-  <!-- ========================= -->
-<!-- ⑦ 参加者の声（Swiperカルーセル） -->
-<!-- ========================= -->
-<section id="voices" class="py-28" style="background-color: #F8F4EE;">
+<!-- ============================== -->
+<!-- ◎ セクション7：参加者の声（カルーセル） -->
+<!-- ============================== -->
+
+<section class="py-28 bg-white">
   <div class="max-w-6xl mx-auto px-6">
 
     <!-- 見出し -->
-    <div data-aos="fade-up" class="mb-12">
+    <div data-aos="fade-up" class="mb-16">
       <div class="h-1.5 w-14 rounded-full mb-5"
            style="background-color: var(--gold);"></div>
       <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
-        参加者の声（抜粋）
+        参加者の声
       </h2>
     </div>
 
-    <!-- Swiper本体 -->
-    <div class="swiper mySwiper">
-      <div class="swiper-wrapper">
+    <!-- カルーセル全体 -->
+    <div data-aos="fade-up" data-aos-delay="100" class="relative">
 
-        <!-- === Slide 1 === -->
-        <div class="swiper-slide">
-          <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-lg">
-            <p class="text-gray-700 mb-6 leading-relaxed">
-              「決算書レビューを通じて、銀行との会話の質が変わりました。
-              これまで“なぜその物件を買うのか”を説明できていなかったことに気づきました。」
+      <!-- スライド領域 -->
+      <div id="testimonialCarousel"
+           class="flex transition-transform duration-500 ease-out">
+        
+        <!-- Slide 1 -->
+        <div class="min-w-full px-4">
+          <div class="p-8 rounded-2xl shadow-lg border border-yellow-200 bg-[var(--light-gold)]">
+            <p class="text-gray-800 text-lg leading-relaxed mb-4">
+              「決算書が理解できた瞬間、銀行との会話が激変しました」
             </p>
-            <div class="text-sm text-gray-500">
-              法人オーナー／40代／関東
-            </div>
+            <p class="text-gray-600 text-sm">
+              40代・法人オーナー（関東）
+            </p>
           </div>
         </div>
 
-        <!-- === Slide 2 === -->
-        <div class="swiper-slide">
-          <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-lg">
-            <p class="text-gray-700 mb-6 leading-relaxed">
-              「自己流で行き詰まっていましたが、逆算モデルを理解してから
-              初めて地銀の本融資が通りました。銀行が見ているポイントを学べたのが大きかったです。」
+        <!-- Slide 2 -->
+        <div class="min-w-full px-4">
+          <div class="p-8 rounded-2xl shadow-lg border border-yellow-200 bg-[var(--light-gold)]">
+            <p class="text-gray-800 text-lg leading-relaxed mb-4">
+              「1年半止まっていた融資が、再開しました。」
             </p>
-            <div class="text-sm text-gray-500">
-              会社員投資家／30代／中部
-            </div>
+            <p class="text-gray-600 text-sm">
+              30代・サラリーマン投資家（中部）
+            </p>
           </div>
         </div>
 
-        <!-- === Slide 3 === -->
-        <div class="swiper-slide">
-          <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-lg">
-            <p class="text-gray-700 mb-6 leading-relaxed">
-              「赤字決算が続いていましたが、決算書を“デザインする”という発想を学び、
-              2期連続で黒字化・正常先維持を達成しました。」
+        <!-- Slide 3 -->
+        <div class="min-w-full px-4">
+          <div class="p-8 rounded-2xl shadow-lg border border-yellow-200 bg-[var(--light-gold)]">
+            <p class="text-gray-800 text-lg leading-relaxed mb-4">
+              「MDismで“逆算の意味”が腹落ちし、初の本融資を獲得できました。」
             </p>
-            <div class="text-sm text-gray-500">
-              法人代表／50代／関西
-            </div>
+            <p class="text-gray-600 text-sm">
+              40代・会社経営（関西）
+            </p>
           </div>
         </div>
 
       </div>
 
-      <!-- ページネーション（ドット） -->
-      <div class="swiper-pagination mt-8"></div>
+      <!-- 左矢印 -->
+      <button id="prevBtn"
+              class="absolute top-1/2 -left-3 md:-left-6 transform -translate-y-1/2
+                     bg-white/90 border border-yellow-300 hover:bg-white
+                     rounded-full w-10 h-10 shadow flex items-center justify-center">
+        <span class="text-gold text-2xl font-bold">‹</span>
+      </button>
 
-      <!-- ナビゲーション（左右の矢印） -->
-      <div class="swiper-button-prev"></div>
-      <div class="swiper-button-next"></div>
+      <!-- 右矢印 -->
+      <button id="nextBtn"
+              class="absolute top-1/2 -right-3 md:-right-6 transform -translate-y-1/2
+                     bg-white/90 border border-yellow-300 hover:bg-white
+                     rounded-full w-10 h-10 shadow flex items-center justify-center">
+        <span class="text-gold text-2xl font-bold">›</span>
+      </button>
 
     </div>
+
   </div>
 </section>
+
+<script>
+  // ======== カルーセルの動作（ループあり） ========
+  const carousel = document.getElementById("testimonialCarousel");
+  const nextBtn = document.getElementById("nextBtn");
+  const prevBtn = document.getElementById("prevBtn");
+
+  let index = 0;
+  const slides = carousel.children;
+  const totalSlides = slides.length;
+
+  function updateCarousel() {
+    carousel.style.transform = `translateX(-${index * 100}%)`;
+  }
+
+  nextBtn.addEventListener("click", () => {
+    index = (index + 1) % totalSlides; // 無限ループ
+    updateCarousel();
+  });
+
+  prevBtn.addEventListener("click", () => {
+    index = (index - 1 + totalSlides) % totalSlides; // 無限ループ
+    updateCarousel();
+  });
+</script>
+
 
 
 
