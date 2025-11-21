@@ -937,6 +937,98 @@
   </div>
 </section>
 
+  <!-- =========================
+     FAQ セクション（アコーディオン）
+========================= -->
+<section class="py-28 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- 見出し -->
+    <div data-aos="fade-up" class="mb-16">
+      <div class="h-1.5 w-14 rounded-full mb-5"
+           style="background-color: var(--gold);"></div>
+      <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
+        よくある質問（FAQ）
+      </h2>
+    </div>
+
+    <!-- アコーディオン全体 -->
+    <div class="space-y-4">
+
+      <!-- Q1 -->
+      <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up">
+        <button class="w-full flex justify-between items-center p-5 text-left faq-toggle">
+          <span class="text-lg font-medium text-gray-900">匿名での参加はできますか？</span>
+          <span class="text-gray-500 transition-transform faq-icon">＋</span>
+        </button>
+        <div class="faq-content hidden px-5 pb-5 text-gray-700">
+          オンラインサロン会員・プロパティ会員は匿名参加が可能です。<br>
+          プラクティス会員以上は、匿名でのご参加はできません。
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up">
+        <button class="w-full flex justify-between items-center p-5 text-left faq-toggle">
+          <span class="text-lg font-medium text-gray-900">入会条件はありますか？</span>
+          <span class="text-gray-500 transition-transform faq-icon">＋</span>
+        </button>
+        <div class="faq-content hidden px-5 pb-5 text-gray-700">
+          サロン会員・プロパティ会員は入会条件はありません。<br><br>
+          プラクティス会員以上は以下が条件となります：<br>
+          ・銀行融資を利用するため定職に就いていること<br>
+          ・購入したい物件に応じた自己資金を保有していること<br><br>
+
+          【フルローン狙いの場合の目安】<br>
+          ・1,000万円物件 → 自己資金600万円<br>
+          ・5,000万円物件 → 自己資金1,000万円<br>
+          ・1億円物件 → 自己資金1,500万円<br><br>
+
+          【頭金1割を入れる場合の目安】<br>
+          ・1,000万円物件 → 自己資金700万円<br>
+          ・5,000万円物件 → 自己資金1,500万円<br>
+          ・1億円物件 → 自己資金2,500万円
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up">
+        <button class="w-full flex justify-between items-center p-5 text-left faq-toggle">
+          <span class="text-lg font-medium text-gray-900">退会するにはどうしたらいいですか？</span>
+          <span class="text-gray-500 transition-transform faq-icon">＋</span>
+        </button>
+        <div class="faq-content hidden px-5 pb-5 text-gray-700">
+          ご退会希望の際は、1か月前までにMDサービス事務局へご連絡ください。<br>
+          自動継続課金を停止し、翌月以降の請求が止まります。<br><br>
+
+          【例】<br>
+          3/18 入会 → 10/15 退会申請 → 11/15 課金停止 → 退会完了
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ▼▼ FAQ アコーディオン用スクリプト（必須） ▼▼ -->
+<script>
+  document.querySelectorAll('.faq-toggle').forEach(button => {
+    button.addEventListener('click', () => {
+      const content = button.nextElementSibling;
+      const icon = button.querySelector('.faq-icon');
+
+      if (content.classList.contains('hidden')) {
+        content.classList.remove('hidden');
+        icon.textContent = '−';
+      } else {
+        content.classList.add('hidden');
+        icon.textContent = '＋';
+      }
+    });
+  });
+</script>
+
+
 
   
 </body>
