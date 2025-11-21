@@ -9,7 +9,7 @@
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Borderless Japan風：細め日本語フォント -->
+  <!-- Borderless Japan風フォント -->
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <style>
@@ -18,13 +18,11 @@
       letter-spacing: 0.3px;
     }
 
-    /* Borderless Japan風ゴールドカラー */
     :root {
       --gold: #C8A654;
-      --gold-light: #F7F3E8;
+      --light-gold: #F7F3E8;
     }
 
-    /* なめらかな淡ゴールドグラデーション */
     .hero-bg {
       background: linear-gradient(
         180deg,
@@ -35,16 +33,10 @@
     }
   </style>
 
+  <!-- Swiper -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 
-  <link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-/>
-  
-</head>
-
-    <!-- AOS Animation -->
+  <!-- AOS Animation -->
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
@@ -57,14 +49,12 @@
       });
     });
   </script>
-
-
-<body class="bg-white text-gray-900">
+</head>
 
 <body class="bg-white text-gray-900">
 
 <!-- ============================= -->
-<!--  固定ヘッダー（ゴールド基調） -->
+<!--  固定ヘッダー（ID追加済み） -->
 <!-- ============================= -->
 
 <header id="main-header"
@@ -73,28 +63,22 @@
 
   <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
-    <!-- ロゴ（画像差し替え可能） -->
     <a href="new-index.html" class="flex items-center space-x-3">
-      <!-- 後で画像に差し替えられます -->
       <img src="https://via.placeholder.com/140x40?text=MD+Logo"
            alt="MDサービス"
            id="header-logo"
            class="h-10 md:h-12 object-contain transition-all duration-300">
     </a>
 
-    <!-- ナビゲーション -->
     <nav class="hidden md:flex space-x-10 text-gray-800 font-medium">
-
       <a href="#concept" class="hover:text-gray-900 transition">コンセプト</a>
       <a href="#features" class="hover:text-gray-900 transition">特徴</a>
       <a href="plan.html" class="hover:text-gray-900 transition">会員プラン</a>
       <a href="#voices" class="hover:text-gray-900 transition">参加者の声</a>
       <a href="#profile" class="hover:text-gray-900 transition">主催者プロフィール</a>
       <a href="#faq" class="hover:text-gray-900 transition">FAQ</a>
-
     </nav>
 
-    <!-- CTAボタン -->
     <a href="#cta"
        class="hidden md:inline-block bg-yellow-600 text-white font-semibold px-6 py-3 rounded-full shadow-lg hover:bg-yellow-700 transition">
        無料説明会
@@ -103,12 +87,8 @@
   </div>
 </header>
 
-<!-- ヘッダー分の余白 -->
 <div class="h-24 md:h-28"></div>
 
-<!-- ============================= -->
-<!--   スクロール時の縮小アニメーション -->
-<!-- ============================= -->
 <script>
   const header = document.getElementById("main-header");
   const logo = document.getElementById("header-logo");
@@ -128,19 +108,14 @@
   });
 </script>
 
-
-
-  <main>
-
 <!-- ============================== -->
-<!-- ◎ ヒーローセクション（ゴールド基調） -->
+<!-- ◎ ヒーローセクション（ID=concept） -->
 <!-- ============================== -->
 
-<section class="relative overflow-hidden py-32" style="background-color: var(--light-gold);">
+<section id="concept" class="relative overflow-hidden py-32" style="background-color: var(--light-gold);">
 
   <div class="max-w-6xl mx-auto px-6">
 
-    <!-- 金ライン＋セクションタイトル -->
     <div class="mb-14">
       <div class="h-1.5 w-16 rounded-full mb-6"
            style="background-color: var(--gold);"></div>
@@ -148,26 +123,22 @@
       <h1 class="text-3xl md:text-5xl font-semibold text-gray-900 leading-snug">
         金融機関が“貸し続けたい”と言う<br>
         決算書をつくる。<br>
-        継続融資 × 規模拡大に特化した正攻法
-        <span class="text-gray-900"><br>
-          「MDism不動産投資モデル」</span>
+        継続融資 × 規模拡大に特化した正攻法<br>
+        <span class="text-gray-900">「MDism不動産投資モデル」</span>
       </h1>
     </div>
 
-    <!-- サブコピー -->
     <p data-aos="fade-up" data-aos-delay="200"
        class="text-lg md:text-xl text-gray-700 leading-relaxed mb-12 max-w-3xl">
       融資環境が厳しくなった2020年以降、<br>
-      たった数年で <strong>18棟・家賃年収1.7億円</strong>まで拡大。
+      たった数年で <strong>18棟・家賃年収1.7億円</strong>まで拡大。<br>
       この成果を支えたのが、<br>
       <strong>“決算書から逆算する” 不動産投資メソッド</strong> です。
     </p>
 
-    <!-- CTAボタン -->
     <div class="mt-10">
-      <a href="#contact"
-         class="inline-block px-10 py-4 text-lg font-semibold text-white rounded-full shadow-lg transition
-                hover:opacity-90"
+      <a href="#cta"
+         class="inline-block px-10 py-4 text-lg font-semibold text-white rounded-full shadow-lg transition hover:opacity-90"
          style="background-color: var(--gold);">
         無料オンライン説明会に申し込む
       </a>
@@ -177,21 +148,13 @@
 
 </section>
 
-
-
-
-    <!-- ここから下に ②悩み・③MDismとは… などを足していきます -->
-
-  </main>
-
 <!-- ============================== -->
-<!-- ◎ セクション2：こんな悩みありませんか？ -->
+<!-- ◎ セクション2（悩み）ID=features -->
 <!-- ============================== -->
 
-<section class="py-28 bg-white">
+<section id="features" class="py-28 bg-white">
   <div class="max-w-6xl mx-auto px-6">
 
-    <!-- 見出し：金ライン＋H2 -->
     <div data-aos="fade-up" class="mb-16">
       <div class="h-1.5 w-14 rounded-full mb-5"
            style="background-color: var(--gold);"></div>
@@ -200,46 +163,37 @@
       </h2>
     </div>
 
-    <!-- お悩みカード（3つ） -->
     <div class="grid md:grid-cols-3 gap-8">
 
-      <!-- 1 -->
-      <div data-aos="fade-up" data-aos-delay="0"
-           class="p-8 rounded-2xl shadow-lg bg-[var(--light-gold)] border border-yellow-200">
+      <div class="p-8 rounded-2xl shadow-lg bg-[var(--light-gold)] border border-yellow-200">
         <p class="text-gray-800 text-lg leading-relaxed">
           1棟目は買えたけれど、<br>
-          <strong class="font-semibold">2棟目の融資が止まった</strong>
+          <strong>2棟目の融資が止まった</strong>
         </p>
       </div>
 
-      <!-- 2 -->
-      <div data-aos="fade-up" data-aos-delay="100"
+      <div 
            class="p-8 rounded-2xl shadow-lg bg-[var(--light-gold)] border border-yellow-200">
         <p class="text-gray-800 text-lg leading-relaxed">
           法人化したのに、<br>
-          <strong class="font-semibold">決算書の評価が上がらない</strong>
+          <strong>決算書の評価が上がらない</strong>
         </p>
       </div>
 
-      <!-- 3 -->
-      <div data-aos="fade-up" data-aos-delay="200"
+      <div 
            class="p-8 rounded-2xl shadow-lg bg-[var(--light-gold)] border border-yellow-200">
         <p class="text-gray-800 text-lg leading-relaxed">
           銀行に行くたび、<br>
-          <strong class="font-semibold">“うまくいかない理由”を説明できない</strong>
+          <strong>“うまくいかない理由”を説明できない</strong>
         </p>
       </div>
 
     </div>
 
-    <!-- 下パートのコピー -->
-    <div data-aos="fade-up" data-aos-delay="300" class="mt-12">
+    <div class="mt-12">
       <p class="text-gray-700 text-lg leading-relaxed">
         もし1つでも当てはまるなら、あなたの課題は<br>
-        <strong class="font-semibold text-gray-900">
-          「物件選び」ではなく「決算書の作り方と戦略」
-        </strong>
-        にある可能性があります。
+        <strong class="text-gray-900">「物件選び」ではなく「決算書の作り方と戦略」</strong> にあります。
       </p>
     </div>
 
@@ -247,16 +201,13 @@
 </section>
 
 
-
-
 <!-- ============================== -->
-<!-- ◎ セクション3：解決策（MDism概要） -->
+<!-- ◎ セクション3：解決策（ID=mdism） -->
 <!-- ============================== -->
 
-<section class="py-28 bg-[var(--light-gold)]/40">
+<section id="mdism" class="py-28 bg-[var(--light-gold)]/40">
   <div class="max-w-6xl mx-auto px-6">
 
-    <!-- 見出し：金ライン＋タイトル -->
     <div data-aos="fade-up" class="mb-16">
       <div class="h-1.5 w-14 rounded-full mb-5"
            style="background-color: var(--gold);"></div>
@@ -265,942 +216,7 @@
       </h2>
     </div>
 
-    <!-- リードコピー -->
-    <p data-aos="fade-up" class="text-lg md:text-xl text-gray-700 leading-relaxed mb-10 max-w-3xl">
-      MDismが導く結論はシンプルです：<br>
-      <strong class="text-gray-900 text-xl">“後先（決算書）から逆算することで、融資は継続できる。”</strong>
+    <p class="text-lg md:text-xl text-gray-700 leading-relaxed mb-10 max-w-3xl">
+      MDismが導く結論は：<br>
+      <strong class="text-gray-900 text-xl">“後先（決算書）から逆算すれば、融資は継続できる。”</strong>
     </p>
-
-    <!-- 2カラム解説 -->
-    <div class="grid md:grid-cols-2 gap-10">
-
-      <!-- 左：一般的な流れ -->
-      <div data-aos="fade-up" data-aos-delay="100"
-           class="p-8 rounded-2xl bg-white shadow-lg border border-yellow-200">
-        <h3 class="text-xl font-semibold text-gray-900 mb-4">
-          ❌ よくある不動産投資の流れ
-        </h3>
-
-        <ul class="text-gray-700 space-y-3">
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span> 物件探し
-          </li>
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span> 購入する
-          </li>
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span> 決算書ができあがる
-          </li>
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span> 銀行評価が下がり、融資が止まる
-          </li>
-        </ul>
-      </div>
-
-      <!-- 右：MDismの流れ -->
-      <div data-aos="fade-up" data-aos-delay="200"
-           class="p-8 rounded-2xl bg-white shadow-lg border border-yellow-200">
-        <h3 class="text-xl font-semibold text-gray-900 mb-4">
-          ◎ MDismの逆算アプローチ
-        </h3>
-
-        <ul class="text-gray-700 space-y-3">
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span>
-            理想の決算書（正常先評価）を先に決める
-          </li>
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span>
-            必要な家賃・耐用年数・経費を逆算する
-          </li>
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span>
-            逆算条件を満たす物件だけを購入する
-          </li>
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span>
-            融資が継続し、規模が自然に拡大していく
-          </li>
-        </ul>
-      </div>
-
-    </div>
-
-    <!-- ボトムコピー -->
-    <div data-aos="fade-up" data-aos-delay="300" class="mt-12">
-      <p class="text-lg text-gray-700 leading-relaxed max-w-3xl">
-        この “決算書から逆算する” モデルは、<br>
-        <strong class="font-semibold text-gray-900">
-          他のスクールには存在しない、唯一の戦略
-        </strong> です。
-      </p>
-    </div>
-
-  </div>
-</section>
-
-
-
-
-<!-- ============================== -->
-<!-- ◎ セクション4：MDサービスの3つの独自性 -->
-<!-- ============================== -->
-
-<section class="py-28 bg-white">
-  <div class="max-w-6xl mx-auto px-6">
-
-    <!-- 見出し：金ライン＋タイトル -->
-    <div data-aos="fade-up" class="mb-16">
-      <div class="h-1.5 w-14 rounded-full mb-5"
-           style="background-color: var(--gold);"></div>
-      <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
-        MDサービスの3つの独自性
-      </h2>
-    </div>
-
-    <!-- 3つの独自性：カードレイアウト -->
-    <div class="grid md:grid-cols-3 gap-10">
-
-      <!-- カード①：決算書デザイン -->
-      <div data-aos="fade-up" data-aos-delay="0"
-           class="p-8 bg-[var(--light-gold)] rounded-2xl shadow-lg border border-yellow-200">
-        <h3 class="text-xl font-semibold text-gray-900 mb-4">
-          ① 決算書デザイン（逆算戦略）
-        </h3>
-        <p class="text-gray-700 leading-relaxed">
-          “貸したくなる決算書” の形を先に決め、そこから  
-          必要な家賃・経費・耐用年数などの数値を逆算します。  
-          この逆算によって、購入する物件が自然に絞り込まれます。
-        </p>
-      </div>
-
-      <!-- カード②：W指導体制 -->
-      <div data-aos="fade-up" data-aos-delay="150"
-           class="p-8 bg-[var(--light-gold)] rounded-2xl shadow-lg border border-yellow-200">
-        <h3 class="text-xl font-semibold text-gray-900 mb-4">
-          ② 貸す側 × 借りる側のW指導体制
-        </h3>
-        <p class="text-gray-700 leading-relaxed">
-          MD（実践者）と  
-          M先生（元金融機関本部の融資責任者）が  
-          双方向から指導するため、  
-          銀行内部の判断基準まで理解した本質的な戦略が身につきます。
-        </p>
-      </div>
-
-      <!-- カード③：実績（再現性の高さ） -->
-      <div data-aos="fade-up" data-aos-delay="300"
-           class="p-8 bg-[var(--light-gold)] rounded-2xl shadow-lg border border-yellow-200">
-        <h3 class="text-xl font-semibold text-gray-900 mb-4">
-          ③ 厳しい融資環境でも伸び続けた実績
-        </h3>
-        <p class="text-gray-700 leading-relaxed">
-          融資環境が厳しくなった2020年以降、  
-          たった数年で <strong>18棟・家賃年収1.7億円</strong> にまで拡大。  
-          逆算モデルと銀行戦略が機能した、  
-          「再現性の高い成功プロセス」です。
-        </p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ============================== -->
-<!-- ◎ セクション5：Before / After（変化の可視化） -->
-<!-- ============================== -->
-
-<section class="py-28 bg-[var(--light-gold)]/40">
-  <div class="max-w-6xl mx-auto px-6">
-
-    <!-- 見出し -->
-    <div data-aos="fade-up" class="mb-16">
-      <div class="h-1.5 w-14 rounded-full mb-5"
-           style="background-color: var(--gold);"></div>
-      <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
-        Before / After：MDismで変わる未来
-      </h2>
-    </div>
-
-    <!-- 2カラムレイアウト -->
-    <div class="grid md:grid-cols-2 gap-10">
-
-      <!-- Before -->
-      <div data-aos="fade-up" data-aos-delay="0"
-           class="p-10 bg-white rounded-2xl shadow-lg border border-yellow-200">
-        <h3 class="text-xl font-semibold text-gray-900 mb-6">❌ Before（よくあるつまづき）</h3>
-
-        <ul class="space-y-4 text-gray-700 leading-relaxed">
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span>
-            利回りだけで物件を探してしまう
-          </li>
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span>
-            決算書の意味がよく分からない
-          </li>
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span>
-            銀行評価が下がりやすい
-          </li>
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span>
-            2棟目以降の融資が止まりがち
-          </li>
-        </ul>
-      </div>
-
-      <!-- After -->
-      <div data-aos="fade-up" data-aos-delay="150"
-           class="p-10 bg-white rounded-2xl shadow-lg border border-yellow-200">
-        <h3 class="text-xl font-semibold text-gray-900 mb-6">✅ After（MDism導入後）</h3>
-
-        <ul class="space-y-4 text-gray-700 leading-relaxed">
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span>
-            “貸したくなる決算書” の形が理解できる
-          </li>
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span>
-            数字から逆算して物件を選べるようになる
-          </li>
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span>
-            銀行評価が安定して上昇する
-          </li>
-          <li class="flex items-start">
-            <span class="text-gold font-bold mr-2">・</span>
-            融資が継続 → 規模拡大が現実的になる
-          </li>
-        </ul>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ============================== -->
-<!-- ◎ セクション6：他スクールとの比較（一般化版） -->
-<!-- ============================== -->
-
-<section class="py-28 bg-[var(--light-gold)]/40">
-  <div class="max-w-6xl mx-auto px-6">
-
-    <!-- 見出し -->
-    <div data-aos="fade-up" class="mb-16">
-      <div class="h-1.5 w-14 rounded-full mb-5"
-           style="background-color: var(--gold);"></div>
-      <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
-        他スクールとの違い（比較）
-      </h2>
-    </div>
-
-    <!-- テーブル（比較表） -->
-    <div data-aos="fade-up" data-aos-delay="100" 
-         class="overflow-hidden rounded-2xl shadow-lg border border-yellow-200 bg-white">
-
-      <table class="w-full text-left border-collapse">
-        <thead>
-          <tr style="background-color: var(--light-gold);">
-            <th class="py-5 px-6 text-gray-900 font-semibold w-1/3">項目</th>
-            <th class="py-5 px-6 text-gray-900 font-semibold w-1/3">MDサービス</th>
-            <th class="py-5 px-6 text-gray-700 font-semibold w-1/3">一般的なスクール</th>
-          </tr>
-        </thead>
-
-        <tbody class="text-gray-700">
-
-          <!-- Row 1 -->
-          <tr class="border-t border-yellow-200">
-            <td class="py-5 px-6 font-semibold">投資モデル</td>
-            <td class="py-5 px-6">
-              決算書 → 逆算 → 物件選定  
-              <br><span class="text-sm text-gray-500">（再現性のある逆算型）</span>
-            </td>
-            <td class="py-5 px-6">
-              物件 → 運営 → 決算書  
-              <br><span class="text-sm text-gray-500">（行き当たりばったりになりやすい）</span>
-            </td>
-          </tr>
-
-          <!-- Row 2 -->
-          <tr class="border-t border-yellow-200">
-            <td class="py-5 px-6 font-semibold">融資戦略の深さ</td>
-            <td class="py-5 px-6">
-              銀行の計算式・指標レベルまで理解し実践
-            </td>
-            <td class="py-5 px-6">
-              一般論中心で具体性に欠ける
-            </td>
-          </tr>
-
-          <!-- Row 3 -->
-          <tr class="border-t border-yellow-200">
-            <td class="py-5 px-6 font-semibold">指導体制</td>
-            <td class="py-5 px-6">
-              借りる側（MD）× 貸す側（元金融機関本部 融資責任者）
-            </td>
-            <td class="py-5 px-6">
-              主催者のみ／借りる側のみ のケースが多い
-            </td>
-          </tr>
-
-          <!-- Row 4 -->
-          <tr class="border-t border-yellow-200">
-            <td class="py-5 px-6 font-semibold">再現性</td>
-            <td class="py-5 px-6">
-              高い。全てが数値とロジックで再現可能
-            </td>
-            <td class="py-5 px-6">
-              低い。属人的になりやすい
-            </td>
-          </tr>
-
-          <!-- Row 5 -->
-          <tr class="border-t border-yellow-200">
-            <td class="py-5 px-6 font-semibold">決算書・財務の理解</td>
-            <td class="py-5 px-6">
-              銀行目線で “貸したい決算書” を設計できる
-            </td>
-            <td class="py-5 px-6">
-              触れない／基礎知識に留まる
-            </td>
-          </tr>
-
-          <!-- Row 6 -->
-          <tr class="border-t border-yellow-200">
-            <td class="py-5 px-6 font-semibold">銀行との関係構築</td>
-            <td class="py-5 px-6">
-              決算書で語れる → 信頼関係が積み上がる
-            </td>
-            <td class="py-5 px-6">
-              担当者頼みになりがち
-            </td>
-          </tr>
-
-          <!-- Row 7 -->
-          <tr class="border-t border-yellow-200">
-            <td class="py-5 px-6 font-semibold">学習内容の体系性</td>
-            <td class="py-5 px-6">
-              体系化された12章のカリキュラム
-            </td>
-            <td class="py-5 px-6">
-              断片的・気づきベースになりやすい
-            </td>
-          </tr>
-
-        </tbody>
-      </table>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ============================== -->
-<!-- ◎ セクション7：参加者の声（カルーセル） -->
-<!-- ============================== -->
-
-<section class="py-28 bg-white">
-  <div class="max-w-6xl mx-auto px-6">
-
-    <!-- 見出し -->
-    <div data-aos="fade-up" class="mb-16">
-      <div class="h-1.5 w-14 rounded-full mb-5"
-           style="background-color: var(--gold);"></div>
-      <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
-        参加者の声
-      </h2>
-    </div>
-
-    <!-- カルーセル全体 -->
-    <div data-aos="fade-up" data-aos-delay="100" class="relative">
-
-      <!-- スライド領域 -->
-      <div id="testimonialCarousel"
-           class="flex transition-transform duration-500 ease-out">
-        
-        <!-- Slide 1 -->
-        <div class="min-w-full px-4">
-          <div class="p-8 rounded-2xl shadow-lg border border-yellow-200 bg-[var(--light-gold)]">
-            <p class="text-gray-800 text-lg leading-relaxed mb-4">
-              「決算書が理解できた瞬間、銀行との会話が激変しました」
-            </p>
-            <p class="text-gray-600 text-sm">
-              40代・法人オーナー（関東）
-            </p>
-          </div>
-        </div>
-
-        <!-- Slide 2 -->
-        <div class="min-w-full px-4">
-          <div class="p-8 rounded-2xl shadow-lg border border-yellow-200 bg-[var(--light-gold)]">
-            <p class="text-gray-800 text-lg leading-relaxed mb-4">
-              「1年半止まっていた融資が、再開しました。」
-            </p>
-            <p class="text-gray-600 text-sm">
-              30代・サラリーマン投資家（中部）
-            </p>
-          </div>
-        </div>
-
-        <!-- Slide 3 -->
-        <div class="min-w-full px-4">
-          <div class="p-8 rounded-2xl shadow-lg border border-yellow-200 bg-[var(--light-gold)]">
-            <p class="text-gray-800 text-lg leading-relaxed mb-4">
-              「MDismで“逆算の意味”が腹落ちし、初の本融資を獲得できました。」
-            </p>
-            <p class="text-gray-600 text-sm">
-              40代・会社経営（関西）
-            </p>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- 左矢印 -->
-      <button id="prevBtn"
-              class="absolute top-1/2 -left-3 md:-left-6 transform -translate-y-1/2
-                     bg-white/90 border border-yellow-300 hover:bg-white
-                     rounded-full w-10 h-10 shadow flex items-center justify-center">
-        <span class="text-gold text-2xl font-bold">‹</span>
-      </button>
-
-      <!-- 右矢印 -->
-      <button id="nextBtn"
-              class="absolute top-1/2 -right-3 md:-right-6 transform -translate-y-1/2
-                     bg-white/90 border border-yellow-300 hover:bg-white
-                     rounded-full w-10 h-10 shadow flex items-center justify-center">
-        <span class="text-gold text-2xl font-bold">›</span>
-      </button>
-
-    </div>
-
-  </div>
-</section>
-
-<script>
-  // ======== カルーセルの動作（ループあり） ========
-  const carousel = document.getElementById("testimonialCarousel");
-  const nextBtn = document.getElementById("nextBtn");
-  const prevBtn = document.getElementById("prevBtn");
-
-  let index = 0;
-  const slides = carousel.children;
-  const totalSlides = slides.length;
-
-  function updateCarousel() {
-    carousel.style.transform = `translateX(-${index * 100}%)`;
-  }
-
-  nextBtn.addEventListener("click", () => {
-    index = (index + 1) % totalSlides; // 無限ループ
-    updateCarousel();
-  });
-
-  prevBtn.addEventListener("click", () => {
-    index = (index - 1 + totalSlides) % totalSlides; // 無限ループ
-    updateCarousel();
-  });
-</script>
-
-
-
-
-
-
-
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-
-<script>
-  const swiper = new Swiper(".mySwiper", {
-    loop: true,
-    speed: 600,
-    spaceBetween: 30,
-    slidesPerView: 1,
-    centeredSlides: false,  // ← ★ここを false にすると右矢印も無限ループします！
-
-    breakpoints: {
-      768: { slidesPerView: 2, centeredSlides: false },
-      1024: { slidesPerView: 2.2, centeredSlides: false },
-    },
-
-    pagination: {
-      el: ".swiper-pagination",
-      clickable: true,
-    },
-    navigation: {
-      nextEl: ".swiper-button-next",
-      prevEl: ".swiper-button-prev",
-    },
-  });
-</script>
-
-<!-- ============================== -->
-<!-- ◎ セクション8：カリキュラム紹介（12章） -->
-<!-- ============================== -->
-
-<section class="py-28 bg-[var(--light-gold)]/40">
-  <div class="max-w-6xl mx-auto px-6">
-
-    <!-- 見出し -->
-    <div data-aos="fade-up" class="mb-16">
-      <div class="h-1.5 w-14 rounded-full mb-5"
-           style="background-color: var(--gold);"></div>
-      <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
-        カリキュラム（全12章）
-      </h2>
-    </div>
-
-    <!-- カードグリッド -->
-    <div class="grid md:grid-cols-3 gap-8">
-
-      <!-- 1～3章 -->
-      <div data-aos="fade-up" class="p-8 bg-white rounded-2xl shadow-lg border border-yellow-200">
-        <h3 class="text-xl font-semibold text-gray-900 mb-4">1〜3章：基礎と決算書の読み解き</h3>
-        <ul class="text-gray-700 space-y-3 leading-relaxed">
-          <li>・BS/PLの構造</li>
-          <li>・銀行が見るポイント</li>
-          <li>・評価の上げ方の基礎</li>
-        </ul>
-      </div>
-
-      <!-- 4～6章 -->
-      <div data-aos="fade-up" data-aos-delay="100"
-           class="p-8 bg-white rounded-2xl shadow-lg border border-yellow-200">
-        <h3 class="text-xl font-semibold text-gray-900 mb-4">4〜6章：逆算モデルの実践</h3>
-        <ul class="text-gray-700 space-y-3 leading-relaxed">
-          <li>・融資戦略の全体像</li>
-          <li>・耐用年数と償却ロジック</li>
-          <li>・購入判断の基準式</li>
-        </ul>
-      </div>
-
-      <!-- 7～9章 -->
-      <div data-aos="fade-up" data-aos-delay="200"
-           class="p-8 bg-white rounded-2xl shadow-lg border border-yellow-200">
-        <h3 class="text-xl font-semibold text-gray-900 mb-4">7〜9章：法人設計と拡大戦略</h3>
-        <ul class="text-gray-700 space-y-3 leading-relaxed">
-          <li>・法人の使い方</li>
-          <li>・税務の基礎と実務</li>
-          <li>・経営者の技量と意思決定</li>
-        </ul>
-      </div>
-
-      <!-- 10～12章 -->
-      <div data-aos="fade-up" data-aos-delay="300"
-           class="p-8 bg-white rounded-2xl shadow-lg border border-yellow-200 md:col-span-3">
-        <h3 class="text-xl font-semibold text-gray-900 mb-4">10〜12章：実践例と応用</h3>
-        <ul class="text-gray-700 space-y-3 leading-relaxed">
-          <li>・実際の決算書添削</li>
-          <li>・銀行への打診ステップ</li>
-          <li>・規模拡大のロードマップ</li>
-        </ul>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-  <!-- ============================== -->
-<!-- ◎ セクション9：参加の流れ（STEP方式） -->
-<!-- ============================== -->
-
-<section class="py-28 bg-white">
-  <div class="max-w-6xl mx-auto px-6">
-
-    <!-- 見出し -->
-    <div data-aos="fade-up" class="mb-16">
-      <div class="h-1.5 w-14 rounded-full mb-5"
-           style="background-color: var(--gold);"></div>
-      <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
-        入会後の流れ
-      </h2>
-    </div>
-
-    <!-- STEP一覧 -->
-    <div class="grid md:grid-cols-3 gap-10">
-
-      <!-- STEP 1 -->
-      <div data-aos="fade-up" class="p-8 rounded-2xl shadow-lg border border-yellow-200 bg-[var(--light-gold)]">
-        <div class="text-gold font-semibold text-xl mb-4">STEP 1</div>
-        <h3 class="text-xl font-semibold text-gray-900 mb-3">入会金・月額の申し込み</h3>
-        <p class="text-gray-700 leading-relaxed">
-          本ページで、入会金・月額費用のお支払い手続きをお願いします。
-        </p>
-      </div>
-
-      <!-- STEP 2 -->
-      <div data-aos="fade-up" data-aos-delay="100"
-           class="p-8 rounded-2xl shadow-lg border border-yellow-200 bg-[var(--light-gold)]">
-        <div class="text-gold font-semibold text-xl mb-4">STEP 2</div>
-        <h3 class="text-xl font-semibold text-gray-900 mb-3">日時/週次で情報を受信する</h3>
-        <p class="text-gray-700 leading-relaxed">
-          ご登録いただいたメールアドレス宛に、学習情報・お知らせをお送りします。
-        </p>
-      </div>
-
-      <!-- STEP 3 -->
-      <div data-aos="fade-up" data-aos-delay="200"
-           class="p-8 rounded-2xl shadow-lg border border-yellow-200 bg-[var(--light-gold)]">
-        <div class="text-gold font-semibold text-xl mb-4">STEP 3</div>
-        <h3 class="text-xl font-semibold text-gray-900 mb-3">勉強会などにご参加（※）</h3>
-        <p class="text-gray-700 leading-relaxed mb-2">
-          毎月のオンライン月例勉強会・復習質問会・  
-          3ヶ月に一度のオフライン勉強会へご参加いただけます。
-        </p>
-        <p class="text-sm text-gray-500">※プラクティス会員のみ対象</p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-  <!-- ============================== -->
-<!-- ◎ セクション10：料金プラン（4プラン構成） -->
-<!-- ============================== -->
-
-<section class="py-28 bg-[var(--light-gold)]/40">
-  <div class="max-w-6xl mx-auto px-6">
-
-    <!-- 見出し -->
-    <div data-aos="fade-up" class="mb-16">
-      <div class="h-1.5 w-14 rounded-full mb-5"
-           style="background-color: var(--gold);"></div>
-      <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
-        料金プラン（4つの会員制度）
-      </h2>
-    </div>
-
-    <!-- 4カードグリッド -->
-    <div class="grid md:grid-cols-2 gap-12">
-
-      <!-- ① MDサロン会員 -->
-      <div data-aos="fade-up" class="p-10 rounded-2xl shadow-lg border border-yellow-200 bg-white">
-        <h3 class="text-xl font-semibold text-gray-900 mb-3">① MDサロン会員</h3>
-        <p class="text-gray-700 mb-4 leading-relaxed">
-          基礎知識を毎日学ぶオンラインサロン。  
-          日次500字の解説＋400本超のアーカイブで、  
-          不動産投資の基礎〜中級の知識を網羅的に学べます。
-        </p>
-
-        <ul class="text-gray-700 space-y-2 mb-4">
-          <li>・月額 980円（税抜）</li>
-          <li>・非売品マニュアル的位置づけ</li>
-          <li>・用語・思考の標準化</li>
-          <li>・自己流の認識を修正して次段階へ</li>
-        </ul>
-
-        <a href="#" class="text-gold font-semibold hover:underline">
-          サロン会員｜詳しくはこちら →
-        </a>
-      </div>
-
-      <!-- ② MDプロパティ会員 -->
-      <div data-aos="fade-up" data-aos-delay="100"
-           class="p-10 rounded-2xl shadow-lg border border-yellow-200 bg-white">
-        <h3 class="text-xl font-semibold text-gray-900 mb-3">② MDプロパティ会員</h3>
-        <p class="text-gray-700 mb-4 leading-relaxed">
-          直近1週間にレインズに登録された売物件に、  
-          推定収益還元評価額・積算評価額を付けて紹介。  
-          銀行に持ち込むべき“アテ物件”が一目で分かります。
-        </p>
-
-        <ul class="text-gray-700 space-y-2 mb-4">
-          <li>・月額 4,980円（税抜）</li>
-          <li>・REINS新着＋推定評価額通知</li>
-          <li>・融資が期待できる物件が分かる</li>
-          <li>・買付→融資交渉の打席数アップ</li>
-        </ul>
-
-        <a href="#" class="text-gold font-semibold hover:underline">
-          プロパティ会員｜詳しくはこちら →
-        </a>
-      </div>
-
-      <!-- ③ MDプラクティス会員 -->
-      <div data-aos="fade-up" data-aos-delay="200"
-           class="p-10 rounded-2xl shadow-lg border border-yellow-200 bg-white">
-        <h3 class="text-xl font-semibold text-gray-900 mb-3">③ MDプラクティス会員</h3>
-        <p class="text-gray-700 mb-4 leading-relaxed">
-          決算書デザイン型の物件選定と、  
-          銀行目線の決算書作り込みを実践する“実践大家会”。  
-          M先生による個別の決算書レビュー付き。
-        </p>
-
-        <ul class="text-gray-700 space-y-2 mb-4">
-          <li>・月額 29,800円（税抜）</li>
-          <li>・月例勉強会／復習質問会</li>
-          <li>・毎月個別面談＋メール相談</li>
-          <li>・債務者区分改善＆継続融資の体系化</li>
-        </ul>
-
-        <a href="#" class="text-gold font-semibold hover:underline">
-          プラクティス会員｜詳しくはこちら →
-        </a>
-      </div>
-
-      <!-- ④ 個別コンサル会員 -->
-      <div data-aos="fade-up" data-aos-delay="300"
-           class="p-10 rounded-2xl shadow-lg border border-yellow-200 bg-white relative">
-
-        <div class="absolute top-4 right-4 text-xs font-bold text-white px-3 py-1 rounded-full"
-             style="background-color: var(--gold);">
-          募集停止中
-        </div>
-
-        <h3 class="text-xl font-semibold text-gray-900 mb-3">④ 個別コンサル会員</h3>
-        <p class="text-gray-700 mb-4 leading-relaxed">
-          MDとM先生による完全オーダーメード指導。  
-          3ヶ月で集中的に“正攻法の再現性”を伝授する特別コンサル。
-        </p>
-
-        <ul class="text-gray-700 space-y-2 mb-4">
-          <li>・550,000円 / 3ヶ月（税抜）</li>
-          <li>・多忙な経営者向けの短期集中コース</li>
-          <li>・プラクティス会員から若干名募集</li>
-        </ul>
-
-        <span class="text-gray-400 font-semibold">
-          ※現在募集停止中
-        </span>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-  <!-- =========================
-     FAQ セクション（アコーディオン）
-========================= -->
-<section class="py-28 bg-white">
-  <div class="max-w-6xl mx-auto px-6">
-
-    <!-- 見出し -->
-    <div data-aos="fade-up" class="mb-16">
-      <div class="h-1.5 w-14 rounded-full mb-5"
-           style="background-color: var(--gold);"></div>
-      <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
-        よくある質問（FAQ）
-      </h2>
-    </div>
-
-    <!-- アコーディオン全体 -->
-    <div class="space-y-4">
-
-      <!-- Q1 -->
-      <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up">
-        <button class="w-full flex justify-between items-center p-5 text-left faq-toggle">
-          <span class="text-lg font-medium text-gray-900">匿名での参加はできますか？</span>
-          <span class="text-gray-500 transition-transform faq-icon">＋</span>
-        </button>
-        <div class="faq-content hidden px-5 pb-5 text-gray-700">
-          オンラインサロン会員・プロパティ会員は匿名参加が可能です。<br>
-          プラクティス会員以上は、匿名でのご参加はできません。
-        </div>
-      </div>
-
-      <!-- Q2 -->
-      <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up">
-        <button class="w-full flex justify-between items-center p-5 text-left faq-toggle">
-          <span class="text-lg font-medium text-gray-900">入会条件はありますか？</span>
-          <span class="text-gray-500 transition-transform faq-icon">＋</span>
-        </button>
-        <div class="faq-content hidden px-5 pb-5 text-gray-700">
-          サロン会員・プロパティ会員は入会条件はありません。<br><br>
-          プラクティス会員以上は以下が条件となります：<br>
-          ・銀行融資を利用するため定職に就いていること<br>
-          ・購入したい物件に応じた自己資金を保有していること<br><br>
-
-          【フルローン狙いの場合の目安】<br>
-          ・1,000万円物件 → 自己資金600万円<br>
-          ・5,000万円物件 → 自己資金1,000万円<br>
-          ・1億円物件 → 自己資金1,500万円<br><br>
-
-          【頭金1割を入れる場合の目安】<br>
-          ・1,000万円物件 → 自己資金700万円<br>
-          ・5,000万円物件 → 自己資金1,500万円<br>
-          ・1億円物件 → 自己資金2,500万円
-        </div>
-      </div>
-
-      <!-- Q3 -->
-      <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up">
-        <button class="w-full flex justify-between items-center p-5 text-left faq-toggle">
-          <span class="text-lg font-medium text-gray-900">退会するにはどうしたらいいですか？</span>
-          <span class="text-gray-500 transition-transform faq-icon">＋</span>
-        </button>
-        <div class="faq-content hidden px-5 pb-5 text-gray-700">
-          ご退会希望の際は、1か月前までにMDサービス事務局へご連絡ください。<br>
-          自動継続課金を停止し、翌月以降の請求が止まります。<br><br>
-
-          【例】<br>
-          3/18 入会 → 10/15 退会申請 → 11/15 課金停止 → 退会完了
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ▼▼ FAQ アコーディオン用スクリプト（必須） ▼▼ -->
-<script>
-  document.querySelectorAll('.faq-toggle').forEach(button => {
-    button.addEventListener('click', () => {
-      const content = button.nextElementSibling;
-      const icon = button.querySelector('.faq-icon');
-
-      if (content.classList.contains('hidden')) {
-        content.classList.remove('hidden');
-        icon.textContent = '−';
-      } else {
-        content.classList.add('hidden');
-        icon.textContent = '＋';
-      }
-    });
-  });
-</script>
-
-<!-- =========================
-     最終CTA（無料説明会）
-========================= -->
-<section class="py-28 bg-white">
-  <div class="max-w-4xl mx-auto px-6 text-center">
-
-    <!-- 見出し -->
-    <div data-aos="fade-up" class="mb-12">
-      <div class="h-1.5 w-14 rounded-full mb-5 mx-auto"
-           style="background-color: var(--gold);"></div>
-      <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
-        まずは無料オンライン説明会から始めませんか？
-      </h2>
-    </div>
-
-    <!-- 説明テキスト -->
-    <p data-aos="fade-up" class="text-lg text-gray-700 leading-relaxed mb-10">
-      60分で「決算書デザイン × 銀行戦略 × 逆算物件選定」を理解できる<br>
-      無料オンライン説明会を開催しています。<br><br>
-      今のあなたの決算書が銀行からどう見られているか、<br>
-      これから何をすべきかが明確になります。
-    </p>
-
-    <!-- CTAボタン -->
-    <div data-aos="fade-up" class="flex flex-col md:flex-row gap-6 justify-center mt-10">
-
-      <!-- メインCTA -->
-      <a href="#"
-         class="px-10 py-4 text-lg font-semibold text-white rounded-full shadow-md hover:opacity-90 transition"
-         style="background-color: var(--gold);">
-        無料オンライン説明会に参加する
-      </a>
-
-      <!-- サブCTA -->
-      <a href="#"
-         class="px-10 py-4 text-lg font-semibold rounded-full border transition shadow-sm"
-         style="color: var(--gold); border-color: var(--gold);">
-        サービス資料を受け取る
-      </a>
-
-    </div>
-  </div>
-</section>
-
-  <!-- =========================
-     お問い合わせ（CONTACT）
-========================= -->
-<section class="py-28 bg-white" id="contact">
-  <div class="max-w-5xl mx-auto px-6">
-
-    <!-- 見出し -->
-    <div data-aos="fade-up" class="mb-16 text-center">
-      <div class="h-1.5 w-14 rounded-full mb-5 mx-auto"
-           style="background-color: var(--gold);"></div>
-      <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
-        お問い合わせ
-      </h2>
-      <p class="text-gray-600 mt-4">
-        MDサービスに関するご質問は、以下よりお気軽にお問い合わせください。
-      </p>
-    </div>
-
-    <!-- 事務局情報 -->
-    <div data-aos="fade-up" class="mb-12 bg-gray-50 p-8 rounded-xl border border-gray-200">
-      <h3 class="text-xl font-semibold text-gray-900 mb-4">MDサービス事務局</h3>
-      <p class="text-gray-700 leading-relaxed">
-        〒410-0056<br>
-        静岡県沼津市高島町15-7 アークビル<br><br>
-
-        営業電話が多いため、2025年3月より電話番号は非公開とさせていただきました。<br>
-        お問い合わせは下のボタンよりメールでご連絡ください。<br><br>
-
-        <span class="font-semibold text-gray-900">営業時間：</span> 9:30〜17:00<br>
-        <span class="font-semibold text-gray-900">定休日：</span> 月曜日
-      </p>
-    </div>
-
-    <!-- お問い合わせボタン -->
-    <div data-aos="fade-up" class="text-center mt-12">
-      <a href="mailto:info@mdfudosan.com"
-         class="inline-block px-10 py-4 text-lg font-semibold text-white rounded-full shadow-md hover:opacity-90 transition"
-         style="background-color: var(--gold);">
-        メールでお問い合わせする
-      </a>
-    </div>
-
-  </div>
-</section>
-
-<!-- =========================
-     フッター（FOOTER）
-========================= -->
-<footer class="bg-gray-50 border-t border-gray-200 mt-20">
-  <div class="max-w-6xl mx-auto px-6 py-14">
-
-    <!-- 上部ナビゲーション -->
-    <div class="flex flex-wrap justify-center gap-8 text-sm text-gray-600 mb-10">
-      <a href="#concept" class="hover:text-gray-900 transition">コンセプト</a>
-      <a href="#profile" class="hover:text-gray-900 transition">主催者プロフィール</a>
-      <a href="#plans" class="hover:text-gray-900 transition">会員制度</a>
-      <a href="#voices" class="hover:text-gray-900 transition">参加者の声</a>
-      <a href="#apply" class="hover:text-gray-900 transition">入会申し込み</a>
-      <a href="#faq" class="hover:text-gray-900 transition">よくある質問</a>
-      <a href="#" class="hover:text-gray-900 transition">プラクティス会員専用ページ</a>
-      <a href="#" class="hover:text-gray-900 transition">会員規約</a>
-    </div>
-
-    <!-- ロゴ・概要 -->
-    <div class="text-center mb-10">
-      <h3 class="text-lg font-semibold text-gray-900 mb-3">
-        MDサービス（MDism不動産投資モデル）
-      </h3>
-      <p class="text-gray-600 text-sm leading-relaxed">
-        銀行が“貸したい”と思う決算書をデザインし、<br>
-        継続融資 × 規模拡大を実現する不動産投資の正攻法。
-      </p>
-    </div>
-
-    <!-- 住所・運営情報 -->
-    <div class="text-center text-gray-600 text-sm leading-relaxed mb-12">
-      〒410-0056 静岡県沼津市高島町15-7 アークビル<br>
-      営業時間 9:30〜17:00（定休日：月曜日）<br>
-      電話番号は営業電話増加のため非公開としております。
-    </div>
-
-    <!-- コピーライト -->
-    <div class="text-center text-gray-500 text-xs">
-      © 2025 MD Service. All rights reserved.
-    </div>
-
-  </div>
-</footer>
-
-  
-</body>
-</html>
