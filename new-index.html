@@ -94,30 +94,39 @@
 
   <main>
 
-    <!-- ========================= -->
-    <!-- ① ファーストビュー（ゴールドグラデ＋ミニマル） -->
-    <!-- ========================= -->
-    <section class="hero-bg">
-      <div class="max-w-5xl mx-auto px-6 py-20 md:py-28">
+  <!-- ========================= -->
+<!-- ① ヒーロー（統一デザイン版） -->
+<!-- ========================= -->
+<section id="hero" class="pt-32 pb-28 bg-white">
+  <div class="max-w-5xl mx-auto px-6">
         
         <!-- 小さなタグライン -->
         <p class="text-xs md:text-sm text-gray-500 mb-4">
           継続融資 × 規模拡大に特化した不動産投資メソッド
         </p>
 
-        <!-- メイン見出し -->
-        <h1 class="text-2xl md:text-4xl leading-relaxed md:leading-relaxed font-semibold mb-6">
-          金融機関が“貸し続けたい”と<br class="hidden md:block">
-          言う決算書をつくる。
-        </h1>
+    <!-- ゴールドライン + H1 -->
+    <div data-aos="fade-up" class="mb-10">
+      <div class="h-1.5 w-20 rounded-full mb-6"
+           style="background-color: var(--gold);"></div>
 
-        <!-- サブコピー -->
-        <p class="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-          融資環境が厳しくなった2020年以降に、
-          <span class="font-semibold">18棟・家賃年収1.7億円</span>まで拡大。<br>
-          この成果を支えたのが、
-          <span class="font-semibold">“決算書から逆算する”不動産投資</span>です。
-        </p>
+      <h1 class="text-3xl md:text-4xl font-semibold leading-snug text-gray-900">
+        金融機関が“貸し続けたい”と言う決算書をつくる。<br>
+        継続融資 × 規模拡大に特化した正攻法
+        <span class="text-gray-900">「MDism不動産投資モデル」</span>
+      </h1>
+    </div>
+
+    <!-- サブコピー -->
+    <p data-aos="fade-up" data-aos-delay="100"
+       class="text-gray-700 text-lg leading-relaxed max-w-3xl">
+      融資環境が厳しくなった2020年以降に、たった数年で
+      <strong class="font-semibold">18棟・家賃年収1.7億円</strong>まで拡大。
+      この成果を支えたのが、<br>
+      <strong class="text-gray-900 font-semibold">
+        “決算書から逆算する” 不動産投資のメソッド
+      </strong>です。
+    </p>
 
         <p class="text-xs md:text-sm text-gray-600 leading-relaxed mb-10">
           単に「利回りの良い物件を買う」のではなく、<br class="hidden md:block">
@@ -125,18 +134,17 @@
           それが<strong>MDism不動産投資モデル</strong>です。
         </p>
 
-        <!-- CTAボタン群 -->
-        <div class="flex flex-col sm:flex-row gap-4 mb-12">
-          <a href="#cta"
-             class="inline-flex items-center justify-center rounded-full px-7 py-3 text-xs md:text-sm font-semibold text-white shadow-sm"
-             style="background-color: var(--gold);">
-            無料オンライン説明会（60分）に申し込む
-          </a>
-          <a href="/plans"
-             class="inline-flex items-center justify-center rounded-full px-7 py-3 text-xs md:text-sm font-semibold border border-gray-300 text-gray-800 bg-white hover:bg-gray-50 transition">
-            プランとサービス内容を見る
-          </a>
-        </div>
+    <!-- CTA -->
+    <div data-aos="fade-up" data-aos-delay="200" class="mt-12">
+      <a href="#cta"
+        class="inline-block px-10 py-4 rounded-full font-semibold text-white shadow-lg hover:opacity-90 transition"
+        style="background-color: var(--gold-dark);">
+        【無料】オンライン説明会に参加する
+      </a>
+    </div>
+
+  </div>
+</section>
 
         <!-- 右側に写真エリア（PC表示のみ） -->
         <div class="mt-6 md:mt-10 grid md:grid-cols-2 gap-10 items-center">
