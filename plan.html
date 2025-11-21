@@ -1,143 +1,177 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>会員プラン詳細 | MDサービス</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>会員プラン詳細｜MDサービス</title>
 
-  <!-- Tailwind CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- ゴールド定義 -->
-  <style>
-    :root {
-      --gold: #c8a045;
-    }
-  </style>
+    <!-- ゴールド定義 -->
+    <style>
+        :root {
+            --gold: #C9A667;
+            --gold-light: #F8F4EC;
+            --deep-navy: #0F1A2C;
+        }
+    </style>
 </head>
 
-<body class="bg-gray-50 text-gray-900">
+<body class="bg-white text-gray-800">
 
-<!-- ===================== -->
-<!-- ヘッダー（簡易版） -->
-<!-- ===================== -->
-<header class="py-5 bg-white border-b shadow-sm">
-  <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
-    <a href="new-index.html" class="text-xl font-semibold" style="color: var(--gold);">MDサービス</a>
-    <a href="new-index.html#apply"
-       class="px-5 py-2 rounded-full text-white font-semibold"
-       style="background: var(--gold);">
-      無料説明会
-    </a>
-  </div>
+<!-- ============================= -->
+<!--  ヘッダー（戻るリンク） -->
+<!-- ============================= -->
+
+<header class="border-b border-gray-200 py-4 bg-white sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
+        <a href="/new-index.html" class="text-gray-600 hover:text-gray-900 text-sm">
+            ← トップページに戻る
+        </a>
+        <span class="text-gray-900 font-semibold">MDサービス｜会員プラン</span>
+    </div>
 </header>
 
-<!-- ===================== -->
-<!-- メインコンテンツ -->
-<!-- ===================== -->
-<main class="max-w-5xl mx-auto px-6 py-20">
+<!-- ============================= -->
+<!--  ヒーローセクション（タイトル） -->
+<!-- ============================= -->
 
-  <!-- 見出し -->
-  <div class="mb-16 text-center">
-    <div class="h-1.5 w-14 mx-auto rounded-full mb-5" style="background: var(--gold);"></div>
-    <h1 class="text-3xl font-semibold">MDサービス｜会員プラン詳細</h1>
-    <p class="text-gray-600 mt-3">
-      4つの会員プランを、もっと詳しく知りたい方向けのページです。
-    </p>
-  </div>
+<section class="bg-[var(--gold-light)] py-24">
+    <div class="max-w-4xl mx-auto px-6 text-center">
 
-  <!-- ====== プラン一覧 ====== -->
-  <div class="space-y-20">
+        <div class="h-1.5 w-14 rounded-full mx-auto mb-6"
+             style="background-color: var(--gold);"></div>
 
-    <!-- ********** ① サロン ********** -->
-    <section class="bg-white p-10 rounded-xl shadow">
-      <h2 class="text-2xl font-semibold mb-4">① MDサロン会員</h2>
-      <p class="text-gray-700 leading-relaxed mb-6">
-        基礎知識を毎日学ぶオンラインサロン。<br>
-        毎日500字以上の記事を配信し、400本超のアーカイブは「非売品の学習マニュアル」です。
-      </p>
+        <h1 class="text-3xl md:text-4xl font-semibold text-gray-900 leading-snug mb-6">
+            MDサービスの会員プラン
+        </h1>
 
-      <ul class="text-gray-700 space-y-2 mb-6">
-        <li>✔ 月額 980円（税抜）</li>
-        <li>✔ 日次500字×400本以上のアーカイブ</li>
-        <li>✔ 投資の前提知識と用語の標準化</li>
-        <li>✔ 自己流からの脱却、基礎固めに</li>
-      </ul>
+        <p class="text-gray-700 text-lg leading-relaxed">
+            学び・実践・金融機関評価・規模拡大。  
+            あなたの現在地に合わせて選べる4種類の会員プランをご紹介します。
+        </p>
+    </div>
+</section>
 
-      <a href="new-index.html#apply"
-         class="inline-block px-6 py-3 rounded-full text-white font-semibold"
-         style="background: var(--gold);">詳しくはこちら</a>
-    </section>
+<!-- ============================= -->
+<!--  4つの会員プラン（カードデザイン） -->
+<!-- ============================= -->
 
-    <!-- ********** ② プロパティ ********** -->
-    <section class="bg-white p-10 rounded-xl shadow">
-      <h2 class="text-2xl font-semibold mb-4">② MDプロパティ会員</h2>
-      <p class="text-gray-700 leading-relaxed mb-6">
-        最新のレインズ新着物件に、<br>
-        「収益還元」「積算」などの推定評価額をセットしてご紹介する物件発掘サービス。
-      </p>
+<section class="py-24">
+    <div class="max-w-6xl mx-auto px-6">
 
-      <ul class="text-gray-700 space-y-2 mb-6">
-        <li>✔ 月額 4,980円（税抜）</li>
-        <li>✔ REINSの新着＋推定評価額</li>
-        <li>✔ “融資が付く物件” に素早く当たる</li>
-        <li>✔ 買付〜融資打診の打席が増える</li>
-      </ul>
+        <!-- セクション見出し -->
+        <div class="mb-16">
+            <div class="h-1.5 w-14 rounded-full mb-5"
+                 style="background-color: var(--gold);"></div>
+            <h2 class="text-2xl md:text-3xl font-semibold text-gray-900">
+                会員プラン一覧
+            </h2>
+        </div>
 
-      <a href="new-index.html#apply"
-         class="inline-block px-6 py-3 rounded-full text-white font-semibold"
-         style="background: var(--gold);">詳しくはこちら</a>
-    </section>
+        <!-- グリッド配置 -->
+        <div class="grid md:grid-cols-2 gap-10">
 
-    <!-- ********** ③ プラクティス ********** -->
-    <section class="bg-white p-10 rounded-xl shadow">
-      <h2 class="text-2xl font-semibold mb-4">③ MDプラクティス会員</h2>
-      <p class="text-gray-700 leading-relaxed mb-6">
-        決算書の作り込み・物件選定・満室経営まで、<br>
-        “本気の規模拡大” を目指す会員向けの実践プログラム。
-      </p>
+            <!-- ① サロン会員 -->
+            <div class="p-8 border border-gray-200 rounded-2xl shadow-sm hover:shadow-md transition bg-white">
+                <h3 class="text-xl font-semibold text-gray-900 mb-4">① MDサロン会員（入門〜初級）</h3>
+                <p class="text-gray-700 mb-4 leading-relaxed">
+                    基礎知識を毎日学ぶオンラインサロン。  
+                    現役投資家（MD）と、金融機関本部で融資責任者を務めた M先生の  
+                    500字×400本超の基礎知識アーカイブを閲覧できます。
+                </p>
 
-      <ul class="text-gray-700 space-y-2 mb-6">
-        <li>✔ 月額 29,800円（税抜）</li>
-        <li>✔ 月例勉強会・復習会・毎月の個別面談</li>
-        <li>✔ 元金融機関本部の融資責任者による決算書レビュー</li>
-        <li>✔ 正攻法で持続的に拡大したい人向け</li>
-      </ul>
+                <ul class="text-gray-700 text-sm space-y-2 mb-6">
+                    <li>・非売品マニュアル級の基礎知識</li>
+                    <li>・毎日500字の記事を配信</li>
+                    <li>・思考の標準化と基礎固め</li>
+                    <li>・到達目標：自己流の修正 → 次のステップへ</li>
+                </ul>
 
-      <a href="new-index.html#apply"
-         class="inline-block px-6 py-3 rounded-full text-white font-semibold"
-         style="background: var(--gold);">詳しくはこちら</a>
-    </section>
+                <div class="text-right font-semibold text-gray-900 text-lg mb-4">
+                    月額 980円（税抜）
+                </div>
+            </div>
 
-    <!-- ********** ④ 個別コンサル ********** -->
-    <section class="bg-white p-10 rounded-xl shadow">
-      <h2 class="text-2xl font-semibold mb-4">④ 個別コンサル</h2>
-      <p class="text-gray-700 leading-relaxed mb-6">
-        MDとM先生のW伴走による、3カ月フルオーダーメードの特別コンサル。
-        募集は年数回、若干名のみです。
-      </p>
+            <!-- ② プロパティ会員 -->
+            <div class="p-8 border border-gray-200 rounded-2xl shadow-sm hover:shadow-md transition bg-white">
+                <h3 class="text-xl font-semibold text-gray-900 mb-4">② MDプロパティ会員（初級〜中級）</h3>
+                <p class="text-gray-700 mb-4 leading-relaxed">
+                    サロンに加えて、最新の REINS 新着物件に  
+                    推定評価額（収益還元・積算）を添えて紹介。  
+                    “銀行に持ち込むべき物件” が一目でわかる強力なプラン。
+                </p>
 
-      <ul class="text-gray-700 space-y-2 mb-6">
-        <li>✔ 550,000円／3ヶ月（税抜）</li>
-        <li>✔ 個別戦略設計</li>
-        <li>✔ 決算書の最適化</li>
-        <li>✔ 融資打診の伴走</li>
-      </ul>
+                <ul class="text-gray-700 text-sm space-y-2 mb-6">
+                    <li>・REINS新着＋推定評価額（収益還元・積算）</li>
+                    <li>・スクリーニング基準の明確化</li>
+                    <li>・買付〜融資交渉の打席を増やす</li>
+                    <li>・到達目標：銀行に持ち込む物件の発掘</li>
+                </ul>
 
-      <span class="text-gray-500 italic">※現在は募集停止中です</span>
-    </section>
+                <div class="text-right font-semibold text-gray-900 text-lg mb-4">
+                    月額 4,980円（税抜）
+                </div>
+            </div>
 
-  </div>
-</main>
+            <!-- ③ プラクティス会員 -->
+            <div class="p-8 border border-gray-200 rounded-2xl shadow-sm hover:shadow-md transition bg-white">
+                <h3 class="text-xl font-semibold text-gray-900 mb-4">③ MDプラクティス会員（初級〜上級）</h3>
+                <p class="text-gray-700 mb-4 leading-relaxed">
+                    MDism不動産投資モデルを実際に学ぶ “実践大家会”。  
+                    決算書デザイン、物件選定、満室経営まで徹底的に指導。  
+                    元金融機関本部の融資責任者による決算書レビュー付き。
+                </p>
 
-<!-- ===================== -->
-<!-- フッター -->
-<!-- ===================== -->
-<footer class="bg-gray-50 border-t border-gray-200 mt-20">
-  <div class="max-w-6xl mx-auto px-6 py-12 text-center text-sm text-gray-600">
-    © 2025 MD Service. All rights reserved.
-  </div>
+                <ul class="text-gray-700 text-sm space-y-2 mb-6">
+                    <li>・月例勉強会／月例復習会</li>
+                    <li>・月1の個別面談（MD＋M先生）</li>
+                    <li>・債務者区分観点での決算書レビュー</li>
+                    <li>・メール相談可</li>
+                    <li>・到達目標：持続的な事業規模拡大</li>
+                </ul>
+
+                <div class="text-right font-semibold text-gray-900 text-lg mb-4">
+                    月額 29,800円（税抜）
+                </div>
+            </div>
+
+            <!-- ④ 個別コンサル会員 -->
+            <div class="p-8 border border-gray-200 rounded-2xl shadow-sm hover:shadow-md transition bg-white">
+                <h3 class="text-xl font-semibold text-gray-900 mb-4">④ 個別コンサル会員（特別枠）</h3>
+                <p class="text-gray-700 mb-4 leading-relaxed">
+                    MD と M先生が 3ヶ月間マンツーマンで指導する  
+                    特別コンサルサービス。  
+                    受講者の状況に完全カスタマイズして徹底支援します。
+                </p>
+
+                <ul class="text-gray-700 text-sm space-y-2 mb-6">
+                    <li>・完全オーダーメード指導</li>
+                    <li>・決算書／戦略／物件選定まで総合サポート</li>
+                    <li>・プラクティス会員から若干名募集</li>
+                </ul>
+
+                <div class="text-right font-semibold text-gray-900 text-lg mb-4">
+                    550,000円 / 3ヶ月（税抜）
+                </div>
+
+                <p class="text-sm text-gray-500">※ 現在募集中止中</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============================= -->
+<!--  フッター -->
+<!-- ============================= -->
+
+<footer class="py-10 border-t border-gray-200 text-center text-sm text-gray-600">
+    © MDサービス事務局  
 </footer>
 
 </body>
 </html>
+
+
