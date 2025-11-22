@@ -1410,31 +1410,38 @@
   <!-- Swiper 初期化（統合） -->
   <!-- ======================= -->
   <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      if (window.Swiper) {
-        // 主催者プロフィール
-        new Swiper('.swiper-profile', {
-          slidesPerView: 1,
-          spaceBetween: 40,
-          pagination: {
-            el: '.swiper-pagination-profile',
-            clickable: true,
-          },
-        });
+  document.addEventListener('DOMContentLoaded', function () {
+    if (window.Swiper) {
 
-        // 参加者の声
-        new Swiper('.swiper-voices', {
-          slidesPerView: 1,
-          spaceBetween: 24,
-          autoHeight: true,
-          pagination: {
-            el: '.swiper-pagination-voices',
-            clickable: true,
-          },
-        });
-      }
-    });
-  </script>
+      // 主催者プロフィール
+      new Swiper('.swiper-profile', {
+        slidesPerView: 1,
+        spaceBetween: 40,
+        pagination: {
+          el: '.swiper-pagination-profile',
+          clickable: true,
+        },
+        grabCursor: true,
+        simulateTouch: true,
+      });
+
+      // 参加者の声
+      new Swiper('.swiper-voices', {
+        slidesPerView: 1,
+        spaceBetween: 24,
+        autoHeight: true,
+        pagination: {
+          el: '.swiper-pagination-voices',
+          clickable: true,
+        },
+        grabCursor: true,
+        simulateTouch: true,
+      });
+
+    }
+  });
+</script>
+
 
 </body>
 </html>
