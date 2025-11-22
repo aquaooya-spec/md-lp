@@ -128,61 +128,99 @@ nav a:hover {
 
 <body class="bg-white text-gray-900">
 
-<!-- ====================================================== -->
-<!--  固定ヘッダー：より上品に・ミニマムに改修            -->
-<!-- ====================================================== -->
+<!-- ============================= -->
+<!-- 固定ヘッダー（改善版） -->
+<!-- ============================= -->
 
-<header id="main-header" class="fixed top-0 left-0 w-full z-50 border-b border-gray-200 bg-white/95 backdrop-blur-md transition-all duration-300">
+<header id="main-header"
+    class="fixed top-0 left-0 w-full z-50 transition-all duration-300 shadow-elegant"
+    style="
+        background: linear-gradient(
+            180deg,
+            var(--light-gold) 0%,
+            #F4EFE2 70%,
+            #F7F3E8 100%
+        );
+        backdrop-filter: blur(6px);
+    "
+>
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
-  <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+        <!-- ロゴ -->
+        <a href="new-index.html" class="flex items-center space-x-3">
+            <div class="rounded-xl p-1"
+                 style="border:1px solid var(--gold); background:white; box-shadow:0 2px 6px rgba(0,0,0,0.06);">
+                <img src="https://via.placeholder.com/140x40?text=MD+Logo"
+                    alt="MDサービス"
+                    id="header-logo"
+                    class="h-10 md:h-12 object-contain transition-all duration-300">
+            </div>
+        </a>
 
-    <!-- ロゴ（高級感を出すため小さめ & 余白調整） -->
-    <a href="new-index.html" class="flex items-center space-x-3">
-      <img src="https://via.placeholder.com/130x40?text=MD+Logo"
-           class="h-10 object-contain transition-all duration-300"
-           alt="MDサービス ロゴ">
-    </a>
+        <!-- PCナビ -->
+        <nav class="hidden md:flex space-x-10 text-gray-800 font-medium text-base tracking-wide">
+            <a href="#concept" class="hover:text-[var(--gold)] transition">コンセプト</a>
+            <a href="#features" class="hover:text-[var(--gold)] transition">特徴</a>
+            <a href="plan.html" class="hover:text-[var(--gold)] transition">会員プラン</a>
+            <a href="voice.html" class="hover:text-[var(--gold)] transition">参加者の声</a>
+            <a href="profile.html" class="hover:text-[var(--gold)] transition">主催者プロフィール</a>
+            <a href="#faq" class="hover:text-[var(--gold)] transition">FAQ</a>
+        </nav>
 
-    <!-- PCナビ（字間調整 & 上品化） -->
-    <nav class="hidden md:flex space-x-8 text-[15px] font-medium text-gray-700">
-      <a href="#concept" class="hover:text-gray-900 transition">コンセプト</a>
-      <a href="#features" class="hover:text-gray-900 transition">特徴</a>
-      <a href="plan.html" class="hover:text-gray-900 transition">会員プラン</a>
-      <a href="voice.html" class="hover:text-gray-900 transition">参加者の声</a>
-      <a href="profile.html" class="hover:text-gray-900 transition">主催者</a>
-      <a href="#faq" class="hover:text-gray-900 transition">FAQ</a>
-    </nav>
+        <!-- スマホ用ハンバーガー -->
+        <button id="hamburgerBtn" class="md:hidden flex flex-col space-y-1.5 focus:outline-none">
+            <span class="w-7 h-0.5 bg-gray-800"></span>
+            <span class="w-7 h-0.5 bg-gray-800"></span>
+            <span class="w-7 h-0.5 bg-gray-800"></span>
+        </button>
+    </div>
 
-    <!-- ハンバーガー -->
-    <button id="hamburgerBtn" class="md:hidden flex flex-col space-y-1">
-      <span class="w-6 h-0.5 bg-gray-800"></span>
-      <span class="w-6 h-0.5 bg-gray-800"></span>
-      <span class="w-6 h-0.5 bg-gray-800"></span>
-    </button>
-  </div>
+    <!-- モバイルメニュー -->
+    <div id="mobileMenu"
+        class="md:hidden hidden flex-col bg-white/95 border-t border-yellow-200 px-6 py-4 space-y-4 text-gray-800 font-medium shadow-xl backdrop-blur-lg">
+        <a href="#concept" class="block">コンセプト</a>
+        <a href="#features" class="block">特徴</a>
+        <a href="plan.html" class="block">会員プラン</a>
+        <a href="voice.html" class="block">参加者の声</a>
+        <a href="profile.html" class="block">主催者プロフィール</a>
+        <a href="#faq" class="block">FAQ</a>
 
-  <!-- モバイルメニュー -->
-  <div id="mobileMenu" class="hidden md:hidden flex-col bg-white border-t border-gray-200 px-6 py-4 space-y-4 text-gray-800 font-medium">
-    <a href="#concept">コンセプト</a>
-    <a href="#features">特徴</a>
-    <a href="plan.html">会員プラン</a>
-    <a href="voice.html">参加者の声</a>
-    <a href="profile.html">主催者</a>
-    <a href="#faq">FAQ</a>
-
-    <a href="#cta" class="block mt-2 text-center bg-[var(--gold)] text-white py-3 rounded-full">
-      無料説明会
-    </a>
-  </div>
-
+        <a href="#cta"
+           class="block mt-2 text-center rounded-full py-3"
+           style="background: var(--gold); color:#fff;">
+           無料説明会
+        </a>
+    </div>
 </header>
 
-<div class="h-20"></div>
-<script>
+<!-- ヘッダー分の余白 -->
+<div class="h-20 md:h-28"></div>
+
+  <script>
+const header = document.getElementById("main-header");
+const logo = document.getElementById("header-logo");
 const btn = document.getElementById("hamburgerBtn");
 const menu = document.getElementById("mobileMenu");
-btn.addEventListener("click", () => { menu.classList.toggle("hidden"); });
+
+window.addEventListener("scroll", () => {
+    if (window.scrollY > 40) {
+        header.style.paddingTop = "0.4rem";
+        header.style.paddingBottom = "0.4rem";
+        logo.classList.add("h-8");
+        logo.classList.remove("h-10", "md:h-12");
+    } else {
+        header.style.paddingTop = "1rem";
+        header.style.paddingBottom = "1rem";
+        logo.classList.add("h-10", "md:h-12");
+        logo.classList.remove("h-8");
+    }
+});
+
+btn.addEventListener("click", () => {
+    menu.classList.toggle("hidden");
+});
 </script>
+
 
 <!-- ====================================================== -->
 <!--  ヒーローセクション：視覚情報を強化した新デザイン     -->
