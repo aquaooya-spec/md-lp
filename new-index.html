@@ -1,268 +1,108 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MDサービス｜継続融資 × 規模拡大の不動産投資モデル</title>
-
-<style>
-/* -------------------------------------- */
-/*  全体のタイポグラフィ改善  */
-/* -------------------------------------- */
-
-body {
-    font-family: 'Noto Sans JP', sans-serif;
-    letter-spacing: 0.25px; /* ほんの少し軽い印象に */
-    line-height: 1.75;      /* 全体の読みやすさ向上 */
-}
-
-/* 見出しは少しタイトにして高級感を維持 */
-h1, h2, h3 {
-    letter-spacing: 0.2px;
-    line-height: 1.4;
-}
-
-/* -------------------------------------- */
-/*  シャドウの統一（カード全般） */
-/* -------------------------------------- */
-
-.shadow-elegant {
-    box-shadow:
-        0 4px 10px rgba(0,0,0,0.03),
-        0 2px 5px rgba(0,0,0,0.04);
-}
-
-/* ボーダレス寄りのやさしい影 */
-.card {
-    @apply rounded-2xl shadow-elegant border border-yellow-200 bg-white;
-}
-
-/* -------------------------------------- */
-/*  画像プレースホルダー（16:9・高級感枠） */
-/* -------------------------------------- */
-
-.image-frame {
-    border: 1px solid var(--gold);
-    border-radius: 20px;
-    overflow: hidden;
-}
-
-.image-frame img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-}
-
-/* 背景用の薄いテクスチャ（ボーダレス風） */
-.bg-texture {
-    background: 
-        linear-gradient(180deg, rgba(255,255,255,0.9), rgba(247,243,232,0.75)),
-        url('https://via.placeholder.com/1200x800/eee/ccc') center/cover;
-}
-
-/* -------------------------------------- */
-/*  セクションの余白を統一  */
-/* -------------------------------------- */
-
-.section-padding {
-    padding-top: 6rem;   /* 24 */
-    padding-bottom: 6rem;
-}
-
-@media (min-width: 768px) {
-    .section-padding {
-        padding-top: 8rem;  /* 32 */
-        padding-bottom: 8rem;
-    }
-}
-
-/* -------------------------------------- */
-/*  小さなラベル（Before/Afterなど） */
-/* -------------------------------------- */
-
-.label-gold {
-    color: var(--gold);
-    font-weight: 600;
-    font-size: 0.95rem;
-}
-
-/* -------------------------------------- */
-/*  CTAボタンの統一強化  */
-/* -------------------------------------- */
-
-.btn-gold {
-    background-color: var(--gold);
-    color: #fff;
-    @apply rounded-full font-semibold shadow-md hover:opacity-90 transition;
-}
-
-.btn-gold-outline {
-    border: 1px solid var(--gold);
-    color: var(--gold);
-    @apply rounded-full font-semibold shadow-sm hover:bg-white/50 transition;
-}
-
-/* -------------------------------------- */
-/*  ナビゲーション hover 改善  */
-/* -------------------------------------- */
-
-nav a:hover {
-    color: var(--gold);
-}
-</style>
-
-
-  <!-- AOS -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      AOS.init({
-        duration: 900,
-        once: true,
-        easing: 'ease-out-quad'
-      });
-    });
-  </script>
-</head>
-
-<body class="bg-white text-gray-900">
-
 <!-- ============================= -->
-<!-- 固定ヘッダー（改善版） -->
+<!--  固定ヘッダー（スマホ対応版） -->
 <!-- ============================= -->
 
 <header id="main-header"
-    class="fixed top-0 left-0 w-full z-50 transition-all duration-300 shadow-elegant"
-    style="
-        background: linear-gradient(
-            180deg,
-            var(--light-gold) 0%,
-            #F4EFE2 70%,
-            #F7F3E8 100%
-        );
-        backdrop-filter: blur(6px);
-    "
->
-    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    class="fixed top-0 left-0 w-full z-50 transition-all duration-300 backdrop-blur-xl"
+    style="background-color: var(--light-gold); box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
 
-        <!-- ロゴ -->
-        <a href="new-index.html" class="flex items-center space-x-3">
-            <div class="rounded-xl p-1"
-                 style="border:1px solid var(--gold); background:white; box-shadow:0 2px 6px rgba(0,0,0,0.06);">
-                <img src="https://via.placeholder.com/140x40?text=MD+Logo"
-                    alt="MDサービス"
-                    id="header-logo"
-                    class="h-10 md:h-12 object-contain transition-all duration-300">
-            </div>
-        </a>
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
-        <!-- PCナビ -->
-        <nav class="hidden md:flex space-x-10 text-gray-800 font-medium text-base tracking-wide">
-            <a href="#concept" class="hover:text-[var(--gold)] transition">コンセプト</a>
-            <a href="#features" class="hover:text-[var(--gold)] transition">特徴</a>
-            <a href="plan.html" class="hover:text-[var(--gold)] transition">会員プラン</a>
-            <a href="voice.html" class="hover:text-[var(--gold)] transition">参加者の声</a>
-            <a href="profile.html" class="hover:text-[var(--gold)] transition">主催者プロフィール</a>
-            <a href="#faq" class="hover:text-[var(--gold)] transition">FAQ</a>
-        </nav>
+    <!-- ロゴ -->
+    <a href="new-index.html" class="flex items-center space-x-3">
+      <img
+        src="https://via.placeholder.com/140x40?text=MD+Logo"
+        alt="MDサービス"
+        id="header-logo"
+        class="h-10 md:h-12 object-contain transition-all duration-300"
+      >
+    </a>
 
-        <!-- スマホ用ハンバーガー -->
-        <button id="hamburgerBtn" class="md:hidden flex flex-col space-y-1.5 focus:outline-none">
-            <span class="w-7 h-0.5 bg-gray-800"></span>
-            <span class="w-7 h-0.5 bg-gray-800"></span>
-            <span class="w-7 h-0.5 bg-gray-800"></span>
-        </button>
-    </div>
+    <!-- PCナビ -->
+    <nav class="hidden md:flex space-x-10 text-gray-800 font-medium">
+      <a href="#concept" class="hover:text-gray-900 transition">コンセプト</a>
+      <a href="#features" class="hover:text-gray-900 transition">特徴</a>
+      <a href="plan.html" class="hover:text-gray-900 transition">会員プラン</a>
+      <a href="voice.html" class="hover:text-gray-900 transition">参加者の声</a>
+      <a href="profile.html" class="hover:text-gray-900 transition">主催者プロフィール</a>
+      <a href="#faq" class="hover:text-gray-900 transition">FAQ</a>
+    </nav>
 
-    <!-- モバイルメニュー -->
-    <div id="mobileMenu"
-        class="md:hidden hidden flex-col bg-white/95 border-t border-yellow-200 px-6 py-4 space-y-4 text-gray-800 font-medium shadow-xl backdrop-blur-lg">
-        <a href="#concept" class="block">コンセプト</a>
-        <a href="#features" class="block">特徴</a>
-        <a href="plan.html" class="block">会員プラン</a>
-        <a href="voice.html" class="block">参加者の声</a>
-        <a href="profile.html" class="block">主催者プロフィール</a>
-        <a href="#faq" class="block">FAQ</a>
+    <!-- スマホ用ハンバーガー -->
+    <button id="hamburgerBtn"
+      class="md:hidden flex flex-col space-y-1.5 focus:outline-none">
+      <span class="w-6 h-0.5 bg-gray-800"></span>
+      <span class="w-6 h-0.5 bg-gray-800"></span>
+      <span class="w-6 h-0.5 bg-gray-800"></span>
+    </button>
+  </div>
 
-        <a href="#cta"
-           class="block mt-2 text-center rounded-full py-3"
-           style="background: var(--gold); color:#fff;">
-           無料説明会
-        </a>
-    </div>
+  <!-- スマホメニュー -->
+  <div id="mobileMenu"
+    class="md:hidden hidden flex-col bg-white border-t border-gray-200 px-6 py-4 space-y-4 text-gray-800 font-medium shadow-lg">
+
+    <a href="#concept" class="block">コンセプト</a>
+    <a href="#features" class="block">特徴</a>
+    <a href="plan.html" class="block">会員プラン</a>
+    <a href="voice.html" class="block">参加者の声</a>
+    <a href="profile.html" class="block">主催者プロフィール</a>
+    <a href="#faq" class="block">FAQ</a>
+
+    <a href="#cta"
+      class="block mt-2 text-center bg-yellow-600 text-white py-3 rounded-full shadow-sm">
+      無料説明会
+    </a>
+  </div>
 </header>
 
 <!-- ヘッダー分の余白 -->
 <div class="h-20 md:h-28"></div>
 
-  <script>
-const header = document.getElementById("main-header");
-const logo = document.getElementById("header-logo");
-const btn = document.getElementById("hamburgerBtn");
-const menu = document.getElementById("mobileMenu");
+<!-- ============================== -->
+<!-- ヒーロー（ID=concept） -->
+<!-- ============================== -->
 
-window.addEventListener("scroll", () => {
-    if (window.scrollY > 40) {
-        header.style.paddingTop = "0.4rem";
-        header.style.paddingBottom = "0.4rem";
-        logo.classList.add("h-8");
-        logo.classList.remove("h-10", "md:h-12");
-    } else {
-        header.style.paddingTop = "1rem";
-        header.style.paddingBottom = "1rem";
-        logo.classList.add("h-10", "md:h-12");
-        logo.classList.remove("h-8");
-    }
-});
+<section id="concept"
+  class="relative overflow-hidden py-24 md:py-32 hero-bg">
 
-btn.addEventListener("click", () => {
-    menu.classList.toggle("hidden");
-});
-</script>
+  <div class="absolute top-0 right-0 w-1/2 h-full opacity-[0.08] pointer-events-none bg-[url('https://via.placeholder.com/800x1200')] bg-cover bg-center hidden md:block"></div>
 
+  <div class="max-w-6xl mx-auto px-6 relative z-10">
 
-<!-- ====================================================== -->
-<!--  ヒーローセクション：視覚情報を強化した新デザイン     -->
-<!-- ====================================================== -->
+    <!-- セクションヘッダー -->
+    <div class="mb-10 md:mb-14">
+      <div class="h-1.5 w-20 rounded-full mb-6"
+          style="background-color: var(--gold);"></div>
 
-<section id="concept" class="relative overflow-hidden pt-28 pb-32 bg-[var(--gold-light)]">
-
-  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-
-    <!-- 左：キャッチコピー -->
-    <div data-aos="fade-up">
-
-      <span class="text-sm font-semibold tracking-widest text-[var(--gold)]">
-        MDism 不動産投資モデル
-      </span>
-
-      <h1 class="mt-4 text-3xl md:text-5xl font-semibold leading-snug text-gray-900">
-        金融機関が “貸したい” と言う  
-        <span class="text-gray-900">決算書をつくる。</span>
+      <h1 class="text-2xl md:text-5xl font-semibold text-gray-900 leading-snug">
+        金融機関が“貸し続けたい”と言う<br class="hidden md:block">
+        決算書をつくる。<br class="hidden md:block"><br>
+        継続融資 × 規模拡大に特化した正攻法<br>
+        <span class="text-gray-900">「MDism不動産投資モデル」</span>
       </h1>
-
-      <p class="mt-8 text-gray-700 text-lg leading-relaxed">
-        2020年以降の厳しい融資環境でも、  
-        <strong class="font-semibold">18棟・家賃1.7億円</strong>へと拡大。  
-        その裏側にあるのが、  
-        <strong class="font-semibold">決算書から逆算する不動産投資モデル</strong>です。
-      </p>
-
-      <div class="mt-10">
-        <a href="#cta"
-          class="inline-block px-8 py-4 text-lg font-semibold text-white rounded-full shadow-md hover:shadow-lg transition"
-          style="background-color: var(--gold);">
-          無料オンライン説明会に申し込む
-        </a>
-      </div>
     </div>
 
-    <!-- 右：イメージ画像（あとで差し替え可能） -->
-    <div data-aos="fade-left" class="hidden md:block">
-      <div class="w-full h-80 rounded-2xl bg-gray-200 flex items-center justify-center text-gray-500 text-lg tracking-wide">
-        イメージ画像<br>（後から差し替え）
-      </div>
+    <!-- リード文 -->
+    <p data-aos="fade-up" data-aos-delay="200"
+      class="text-base md:text-xl text-gray-700 leading-relaxed mb-10 md:mb-12 max-w-3xl">
+      融資環境が厳しくなった2020年以降、<br class="hidden md:block"><br>
+      たった数年で <strong>18棟・家賃年収1.7億円</strong>まで拡大。<br class="hidden md:block"><br>
+      この成果を支えたのが、<br class="hidden md:block">
+      <strong>“決算書から逆算する” 不動産投資メソッド</strong> です。
+    </p>
+
+    <!-- CTAボタン -->
+    <div class="mt-6 md:mt-10">
+      <a href="#cta"
+        class="inline-flex items-center gap-3 px-8 md:px-10 py-3.5 md:py-4 text-base md:text-lg font-semibold text-white rounded-full shadow-xl hover:shadow-2xl transition hover:opacity-90"
+        style="background-color: var(--gold);">
+        <span>無料オンライン説明会に申し込む</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg>
+      </a>
     </div>
 
   </div>
