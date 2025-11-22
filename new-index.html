@@ -5,22 +5,112 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MDサービス｜継続融資 × 規模拡大の不動産投資モデル</title>
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
+<style>
+/* -------------------------------------- */
+/*  全体のタイポグラフィ改善  */
+/* -------------------------------------- */
 
-  <!-- フォント & カスタムカラー -->
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --gold: #C9A667;
-      --gold-light: #F8F4EC;
-      --gold-bg: #F3EFE6;
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    letter-spacing: 0.25px; /* ほんの少し軽い印象に */
+    line-height: 1.75;      /* 全体の読みやすさ向上 */
+}
+
+/* 見出しは少しタイトにして高級感を維持 */
+h1, h2, h3 {
+    letter-spacing: 0.2px;
+    line-height: 1.4;
+}
+
+/* -------------------------------------- */
+/*  シャドウの統一（カード全般） */
+/* -------------------------------------- */
+
+.shadow-elegant {
+    box-shadow:
+        0 4px 10px rgba(0,0,0,0.03),
+        0 2px 5px rgba(0,0,0,0.04);
+}
+
+/* ボーダレス寄りのやさしい影 */
+.card {
+    @apply rounded-2xl shadow-elegant border border-yellow-200 bg-white;
+}
+
+/* -------------------------------------- */
+/*  画像プレースホルダー（16:9・高級感枠） */
+/* -------------------------------------- */
+
+.image-frame {
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.image-frame img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* 背景用の薄いテクスチャ（ボーダレス風） */
+.bg-texture {
+    background: 
+        linear-gradient(180deg, rgba(255,255,255,0.9), rgba(247,243,232,0.75)),
+        url('https://via.placeholder.com/1200x800/eee/ccc') center/cover;
+}
+
+/* -------------------------------------- */
+/*  セクションの余白を統一  */
+/* -------------------------------------- */
+
+.section-padding {
+    padding-top: 6rem;   /* 24 */
+    padding-bottom: 6rem;
+}
+
+@media (min-width: 768px) {
+    .section-padding {
+        padding-top: 8rem;  /* 32 */
+        padding-bottom: 8rem;
     }
-    body {
-      font-family: 'Noto Sans JP', sans-serif;
-      letter-spacing: 0.2px;
-    }
-  </style>
+}
+
+/* -------------------------------------- */
+/*  小さなラベル（Before/Afterなど） */
+/* -------------------------------------- */
+
+.label-gold {
+    color: var(--gold);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* -------------------------------------- */
+/*  CTAボタンの統一強化  */
+/* -------------------------------------- */
+
+.btn-gold {
+    background-color: var(--gold);
+    color: #fff;
+    @apply rounded-full font-semibold shadow-md hover:opacity-90 transition;
+}
+
+.btn-gold-outline {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    @apply rounded-full font-semibold shadow-sm hover:bg-white/50 transition;
+}
+
+/* -------------------------------------- */
+/*  ナビゲーション hover 改善  */
+/* -------------------------------------- */
+
+nav a:hover {
+    color: var(--gold);
+}
+</style>
+
 
   <!-- AOS -->
   <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
